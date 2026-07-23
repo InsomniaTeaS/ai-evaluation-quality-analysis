@@ -1,0 +1,1201 @@
+evaluation_id,evaluation_date,model_version,modality,task_type,reviewer,review_seconds,instruction_score,factual_score,coherence_score,pass_flag,failure_type,severity,hallucination_flag,review_notes
+E00001,2026-02-19,Model 1.1,Text,Multi-step Task,Reviewer B,73,5,5,5,1,None,None,0,
+E00002,2026-02-02,Model 1.1,Image,Instruction Following,Reviewer C,119,3,5,3,1,None,None,0,
+E00003,2026-03-14,Model 1.1,Workflow,Classification,Reviewer B,269,5,4,5,1,None,None,0,
+E00004,2026-02-18,Model 1.1,Text,Summarization,Reviewer C,75,5,4,5,1,None,None,0,
+E00005,2026-03-14,Model 1.2,Image,Multi-step Task,Reviewer B,158,3,2,2,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E00006,2026-02-01,Model 1.1,Workflow,Classification,Reviewer B,252,2,2,4,0,Instruction Non-Compliance,Low,0,Instruction Non-Compliance identified during rubric review.
+E00007,2026-02-04,Model 1.2,Image,Factual QA,Reviewer B,84,5,5,5,1,None,None,0,
+E00008,2026-02-23,Model 1.2,Workflow,Summarization,Reviewer A,194,4,3,2,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E00009,2026-02-18,Model 1.0,Text,Summarization,Reviewer A,172,5,4,3,1,None,None,0,
+E00010,2026-02-20,Model 1.1,Image,Classification,Reviewer C,162,5,4,4,1,None,None,0,
+E00011,2026-03-01,Model 1.1,Image,Summarization,Reviewer C,225,5,5,5,1,None,None,0,
+E00012,2026-03-27,Model 1.0,Image,Classification,Reviewer B,169,2,2,3,0,Incomplete Answer,Critical,0,Incomplete Answer identified during rubric review.
+E00013,2026-03-01,Model 1.2,Image,Classification,Reviewer A,115,4,3,1,0,Hallucination,Low,1,Hallucination identified during rubric review.
+E00014,2026-03-12,Model 1.2,Text,Classification,Reviewer B,64,3,4,5,1,None,None,0,
+E00015,2026-03-13,Model 1.2,Workflow,Multi-step Task,Reviewer C,261,5,3,4,1,None,None,0,
+E00016,2026-02-28,Model 1.2,Text,Summarization,Reviewer B,35,5,4,5,1,None,None,0,
+E00017,2026-03-16,Model 1.1,Text,Classification,Reviewer C,74,5,3,4,1,None,None,0,
+E00018,2026-03-07,Model 1.1,Image,Multi-step Task,Reviewer B,106,3,3,1,0,Instruction Non-Compliance,High,0,Instruction Non-Compliance identified during rubric review.
+E00019,2026-03-09,Model 1.2,Workflow,Classification,Reviewer B,215,4,5,4,1,None,None,0,
+E00020,2026-02-17,Model 1.2,Workflow,Multi-step Task,Reviewer B,198,5,4,5,1,None,None,0,
+E00021,2026-02-28,Model 1.2,Image,Summarization,Reviewer C,128,3,4,4,1,None,None,0,
+E00022,2026-02-18,Model 1.1,Image,Multi-step Task,Reviewer A,219,1,3,3,0,Incomplete Answer,Low,0,Incomplete Answer identified during rubric review.
+E00023,2026-02-19,Model 1.1,Text,Factual QA,Reviewer C,163,3,3,4,0,Hallucination,High,1,Hallucination identified during rubric review.
+E00024,2026-03-17,Model 1.2,Audio,Multi-step Task,Reviewer B,175,5,5,5,1,None,None,0,
+E00025,2026-02-25,Model 1.1,Text,Factual QA,Reviewer A,117,3,3,4,0,Formatting Error,Medium,0,Formatting Error identified during rubric review.
+E00026,2026-02-25,Model 1.2,Audio,Classification,Reviewer B,150,5,5,4,1,None,None,0,
+E00027,2026-02-04,Model 1.0,Text,Factual QA,Reviewer C,135,5,5,5,1,None,None,0,
+E00028,2026-02-11,Model 1.1,Workflow,Factual QA,Reviewer B,219,3,3,4,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E00029,2026-02-26,Model 1.2,Text,Classification,Reviewer B,35,5,5,5,1,None,None,0,
+E00030,2026-02-09,Model 1.0,Workflow,Factual QA,Reviewer B,201,5,5,4,1,None,None,0,
+E00031,2026-03-08,Model 1.2,Workflow,Classification,Reviewer B,221,1,2,2,0,Hallucination,Low,1,Hallucination identified during rubric review.
+E00032,2026-03-26,Model 1.0,Image,Summarization,Reviewer C,174,5,3,5,1,None,None,0,
+E00033,2026-03-14,Model 1.2,Image,Classification,Reviewer A,210,5,5,5,1,None,None,0,
+E00034,2026-02-03,Model 1.0,Audio,Multi-step Task,Reviewer B,139,5,4,5,1,None,None,0,
+E00035,2026-03-12,Model 1.1,Audio,Instruction Following,Reviewer B,150,5,5,5,1,None,None,0,
+E00036,2026-03-28,Model 1.1,Image,Multi-step Task,Reviewer C,72,4,4,5,1,None,None,0,
+E00037,2026-02-06,Model 1.2,Workflow,Summarization,Reviewer B,221,4,3,4,1,None,None,0,
+E00038,2026-03-06,Model 1.0,Workflow,Instruction Following,Reviewer B,233,4,4,4,1,None,None,0,
+E00039,2026-03-05,Model 1.1,Text,Factual QA,Reviewer C,132,4,4,4,1,None,None,0,
+E00040,2026-03-06,Model 1.0,Text,Instruction Following,Reviewer C,55,5,4,5,1,None,None,0,
+E00041,2026-02-22,Model 1.0,Text,Factual QA,Reviewer B,133,4,4,4,1,None,None,0,
+E00042,2026-02-23,Model 1.2,Image,Classification,Reviewer C,159,3,2,2,0,Instruction Non-Compliance,Medium,0,Instruction Non-Compliance identified during rubric review.
+E00043,2026-02-16,Model 1.1,Workflow,Summarization,Reviewer B,241,5,5,5,1,None,None,0,
+E00044,2026-03-06,Model 1.0,Image,Multi-step Task,Reviewer B,161,2,4,2,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E00045,2026-02-02,Model 1.2,Workflow,Summarization,Reviewer A,191,4,4,5,1,None,None,0,
+E00046,2026-02-21,Model 1.2,Audio,Classification,Reviewer B,195,2,1,2,0,Instruction Non-Compliance,Medium,0,Instruction Non-Compliance identified during rubric review.
+E00047,2026-02-04,Model 1.1,Audio,Summarization,Reviewer B,217,4,5,5,1,None,None,0,
+E00048,2026-03-19,Model 1.2,Text,Factual QA,Reviewer B,55,4,5,4,1,None,None,0,
+E00049,2026-02-23,Model 1.0,Image,Instruction Following,Reviewer B,111,4,5,5,1,None,None,0,
+E00050,2026-03-11,Model 1.2,Text,Factual QA,Reviewer C,43,5,4,5,1,None,None,0,
+E00051,2026-02-02,Model 1.2,Text,Instruction Following,Reviewer C,35,1,3,2,0,Instruction Non-Compliance,Medium,0,Instruction Non-Compliance identified during rubric review.
+E00052,2026-03-01,Model 1.1,Image,Factual QA,Reviewer B,35,5,5,4,1,None,None,0,
+E00053,2026-03-02,Model 1.1,Audio,Factual QA,Reviewer C,228,5,4,4,1,None,None,0,
+E00054,2026-02-09,Model 1.0,Image,Factual QA,Reviewer C,196,3,3,4,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E00055,2026-02-07,Model 1.0,Workflow,Instruction Following,Reviewer A,167,5,5,5,1,None,None,0,
+E00056,2026-03-14,Model 1.0,Workflow,Multi-step Task,Reviewer A,241,4,4,5,1,None,None,0,
+E00057,2026-03-23,Model 1.0,Image,Factual QA,Reviewer B,154,1,3,2,0,Logic Error,High,0,Logic Error identified during rubric review.
+E00058,2026-02-13,Model 1.1,Text,Multi-step Task,Reviewer B,164,5,4,4,1,None,None,0,
+E00059,2026-03-25,Model 1.1,Image,Multi-step Task,Reviewer B,86,4,5,5,1,None,None,0,
+E00060,2026-02-07,Model 1.0,Audio,Multi-step Task,Reviewer A,105,4,4,5,1,None,None,0,
+E00061,2026-02-13,Model 1.0,Text,Classification,Reviewer C,126,4,4,5,1,None,None,0,
+E00062,2026-02-06,Model 1.2,Image,Instruction Following,Reviewer C,145,4,5,4,1,None,None,0,
+E00063,2026-02-10,Model 1.2,Text,Summarization,Reviewer C,98,5,3,5,1,None,None,0,
+E00064,2026-03-10,Model 1.2,Text,Factual QA,Reviewer B,66,4,5,4,1,None,None,0,
+E00065,2026-03-04,Model 1.2,Image,Summarization,Reviewer A,189,4,3,2,0,Logic Error,Critical,0,Logic Error identified during rubric review.
+E00066,2026-02-04,Model 1.2,Text,Classification,Reviewer C,168,3,2,2,0,Instruction Non-Compliance,Medium,0,Instruction Non-Compliance identified during rubric review.
+E00067,2026-02-28,Model 1.0,Image,Summarization,Reviewer A,179,5,5,4,1,None,None,0,
+E00068,2026-03-19,Model 1.1,Workflow,Instruction Following,Reviewer A,256,3,1,1,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E00069,2026-03-17,Model 1.0,Audio,Summarization,Reviewer C,176,4,3,5,1,None,None,0,
+E00070,2026-03-27,Model 1.1,Workflow,Summarization,Reviewer A,208,4,4,5,1,None,None,0,
+E00071,2026-03-02,Model 1.2,Text,Factual QA,Reviewer A,102,5,3,5,1,None,None,0,
+E00072,2026-03-13,Model 1.2,Text,Factual QA,Reviewer B,115,4,4,4,1,None,None,0,
+E00073,2026-03-03,Model 1.2,Image,Classification,Reviewer C,139,5,4,5,1,None,None,0,
+E00074,2026-03-03,Model 1.0,Text,Factual QA,Reviewer A,35,5,5,4,1,None,None,0,
+E00075,2026-02-13,Model 1.1,Workflow,Classification,Reviewer A,211,5,5,4,1,None,None,0,
+E00076,2026-03-04,Model 1.2,Audio,Multi-step Task,Reviewer B,185,5,5,5,1,None,None,0,
+E00077,2026-02-23,Model 1.1,Text,Instruction Following,Reviewer B,56,4,5,4,1,None,None,0,
+E00078,2026-03-24,Model 1.2,Text,Summarization,Reviewer A,202,2,3,2,0,Instruction Non-Compliance,Medium,0,Instruction Non-Compliance identified during rubric review.
+E00079,2026-02-23,Model 1.1,Audio,Classification,Reviewer B,150,5,4,5,1,None,None,0,
+E00080,2026-03-03,Model 1.0,Text,Factual QA,Reviewer C,87,5,4,5,1,None,None,0,
+E00081,2026-03-09,Model 1.2,Image,Classification,Reviewer A,112,3,1,3,0,Formatting Error,Medium,0,Formatting Error identified during rubric review.
+E00082,2026-02-26,Model 1.1,Text,Multi-step Task,Reviewer A,127,4,4,5,1,None,None,0,
+E00083,2026-03-28,Model 1.1,Text,Factual QA,Reviewer A,53,5,5,5,1,None,None,0,
+E00084,2026-02-17,Model 1.1,Image,Instruction Following,Reviewer B,166,5,5,4,1,None,None,0,
+E00085,2026-02-18,Model 1.1,Text,Factual QA,Reviewer C,90,3,5,5,1,None,None,0,
+E00086,2026-02-27,Model 1.1,Text,Summarization,Reviewer B,63,3,3,5,1,None,None,0,
+E00087,2026-02-04,Model 1.0,Text,Multi-step Task,Reviewer C,107,2,3,2,0,Logic Error,Medium,0,Logic Error identified during rubric review.
+E00088,2026-02-18,Model 1.1,Audio,Summarization,Reviewer B,213,5,4,4,1,None,None,0,
+E00089,2026-03-13,Model 1.2,Audio,Instruction Following,Reviewer B,207,5,5,4,1,None,None,0,
+E00090,2026-02-12,Model 1.2,Image,Summarization,Reviewer A,154,5,4,5,1,None,None,0,
+E00091,2026-02-18,Model 1.1,Text,Summarization,Reviewer C,84,4,5,5,1,None,None,0,
+E00092,2026-02-09,Model 1.0,Image,Classification,Reviewer A,48,3,3,2,0,Instruction Non-Compliance,Medium,0,Instruction Non-Compliance identified during rubric review.
+E00093,2026-02-13,Model 1.2,Workflow,Summarization,Reviewer A,223,4,5,5,1,None,None,0,
+E00094,2026-03-06,Model 1.0,Workflow,Multi-step Task,Reviewer C,250,1,2,1,0,Formatting Error,High,0,Formatting Error identified during rubric review.
+E00095,2026-03-21,Model 1.1,Text,Summarization,Reviewer A,133,5,4,5,1,None,None,0,
+E00096,2026-03-23,Model 1.1,Text,Instruction Following,Reviewer A,162,5,4,5,1,None,None,0,
+E00097,2026-02-14,Model 1.1,Audio,Multi-step Task,Reviewer B,146,3,3,3,0,Logic Error,Low,0,Logic Error identified during rubric review.
+E00098,2026-03-22,Model 1.0,Text,Summarization,Reviewer A,96,4,5,5,1,None,None,0,
+E00099,2026-02-11,Model 1.1,Text,Classification,Reviewer C,62,3,3,2,0,Incomplete Answer,Medium,0,Incomplete Answer identified during rubric review.
+E00100,2026-02-20,Model 1.0,Text,Instruction Following,Reviewer C,127,1,2,1,0,Logic Error,High,0,Logic Error identified during rubric review.
+E00101,2026-03-03,Model 1.0,Workflow,Instruction Following,Reviewer A,306,3,5,5,1,None,None,0,
+E00102,2026-03-22,Model 1.1,Image,Instruction Following,Reviewer B,183,4,5,5,1,None,None,0,
+E00103,2026-03-03,Model 1.1,Text,Summarization,Reviewer C,35,4,5,5,1,None,None,0,
+E00104,2026-02-07,Model 1.1,Workflow,Summarization,Reviewer A,197,5,5,5,1,None,None,0,
+E00105,2026-02-25,Model 1.1,Image,Instruction Following,Reviewer C,100,1,2,2,0,Incomplete Answer,Medium,0,Incomplete Answer identified during rubric review.
+E00106,2026-02-20,Model 1.0,Text,Multi-step Task,Reviewer A,153,4,5,5,1,None,None,0,
+E00107,2026-03-26,Model 1.0,Text,Instruction Following,Reviewer A,143,4,5,5,1,None,None,0,
+E00108,2026-02-12,Model 1.2,Image,Summarization,Reviewer A,122,5,5,5,1,None,None,0,
+E00109,2026-03-26,Model 1.2,Image,Classification,Reviewer A,180,5,5,4,1,None,None,0,
+E00110,2026-02-14,Model 1.1,Text,Summarization,Reviewer C,102,5,5,4,1,None,None,0,
+E00111,2026-02-10,Model 1.2,Text,Summarization,Reviewer C,142,5,5,5,1,None,None,0,
+E00112,2026-03-26,Model 1.0,Text,Multi-step Task,Reviewer B,104,3,4,5,1,None,None,0,
+E00113,2026-03-01,Model 1.0,Audio,Instruction Following,Reviewer B,181,5,3,5,1,None,None,0,
+E00114,2026-02-14,Model 1.1,Text,Factual QA,Reviewer A,146,1,3,1,0,Formatting Error,High,0,Formatting Error identified during rubric review.
+E00115,2026-03-07,Model 1.2,Text,Factual QA,Reviewer C,82,5,5,5,1,None,None,0,
+E00116,2026-02-20,Model 1.1,Text,Classification,Reviewer B,115,1,3,2,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E00117,2026-02-24,Model 1.1,Image,Classification,Reviewer B,166,5,4,3,1,None,None,0,
+E00118,2026-02-28,Model 1.0,Text,Summarization,Reviewer B,96,2,1,4,0,Incomplete Answer,High,0,Incomplete Answer identified during rubric review.
+E00119,2026-03-11,Model 1.1,Text,Instruction Following,Reviewer A,134,5,5,5,1,None,None,0,
+E00120,2026-03-12,Model 1.2,Text,Summarization,Reviewer A,92,4,4,5,1,None,None,0,
+E00121,2026-03-04,Model 1.1,Audio,Classification,Reviewer C,234,2,3,3,0,Logic Error,High,0,Logic Error identified during rubric review.
+E00122,2026-02-09,Model 1.1,Image,Classification,Reviewer A,168,5,5,4,1,None,None,0,
+E00123,2026-03-15,Model 1.2,Image,Summarization,Reviewer B,66,5,4,5,1,None,None,0,
+E00124,2026-02-17,Model 1.2,Workflow,Summarization,Reviewer A,279,4,5,5,1,None,None,0,
+E00125,2026-02-17,Model 1.1,Workflow,Instruction Following,Reviewer A,230,1,2,3,0,Hallucination,High,1,Hallucination identified during rubric review.
+E00126,2026-02-05,Model 1.2,Workflow,Summarization,Reviewer B,212,5,4,5,1,None,None,0,
+E00127,2026-02-24,Model 1.1,Text,Classification,Reviewer A,103,5,4,5,1,None,None,0,
+E00128,2026-02-28,Model 1.0,Audio,Multi-step Task,Reviewer B,243,5,5,5,1,None,None,0,
+E00129,2026-03-16,Model 1.2,Text,Instruction Following,Reviewer C,73,4,5,5,1,None,None,0,
+E00130,2026-02-18,Model 1.2,Audio,Instruction Following,Reviewer A,175,4,3,5,1,None,None,0,
+E00131,2026-02-25,Model 1.2,Audio,Multi-step Task,Reviewer A,231,5,5,5,1,None,None,0,
+E00132,2026-02-15,Model 1.1,Text,Classification,Reviewer A,106,4,5,4,1,None,None,0,
+E00133,2026-03-06,Model 1.0,Text,Classification,Reviewer A,112,3,1,2,0,Logic Error,Medium,0,Logic Error identified during rubric review.
+E00134,2026-03-23,Model 1.0,Workflow,Summarization,Reviewer A,231,5,4,5,1,None,None,0,
+E00135,2026-03-08,Model 1.2,Audio,Factual QA,Reviewer B,206,5,5,5,1,None,None,0,
+E00136,2026-02-27,Model 1.0,Text,Factual QA,Reviewer A,72,2,1,2,0,Hallucination,Critical,1,Hallucination identified during rubric review.
+E00137,2026-02-26,Model 1.0,Audio,Multi-step Task,Reviewer A,210,5,5,4,1,None,None,0,
+E00138,2026-03-25,Model 1.2,Image,Summarization,Reviewer C,163,3,4,4,1,None,None,0,
+E00139,2026-02-17,Model 1.0,Image,Summarization,Reviewer A,151,3,3,1,0,Formatting Error,Medium,0,Formatting Error identified during rubric review.
+E00140,2026-02-05,Model 1.1,Workflow,Multi-step Task,Reviewer A,288,3,3,2,0,Logic Error,Critical,0,Logic Error identified during rubric review.
+E00141,2026-03-21,Model 1.1,Text,Factual QA,Reviewer A,145,5,4,5,1,None,None,0,
+E00142,2026-02-17,Model 1.1,Image,Multi-step Task,Reviewer C,85,5,4,4,1,None,None,0,
+E00143,2026-02-10,Model 1.2,Text,Classification,Reviewer B,90,2,1,1,0,Logic Error,Medium,0,Logic Error identified during rubric review.
+E00144,2026-02-04,Model 1.1,Text,Classification,Reviewer C,115,5,5,5,1,None,None,0,
+E00145,2026-02-07,Model 1.0,Audio,Instruction Following,Reviewer C,175,5,4,4,1,None,None,0,
+E00146,2026-02-07,Model 1.0,Text,Multi-step Task,Reviewer A,105,5,5,4,1,None,None,0,
+E00147,2026-02-25,Model 1.1,Image,Factual QA,Reviewer A,124,5,3,5,1,None,None,0,
+E00148,2026-03-08,Model 1.2,Workflow,Classification,Reviewer B,249,5,4,5,1,None,None,0,
+E00149,2026-03-12,Model 1.0,Text,Instruction Following,Reviewer C,123,1,4,4,0,Incomplete Answer,High,0,Incomplete Answer identified during rubric review.
+E00150,2026-03-07,Model 1.0,Audio,Instruction Following,Reviewer A,155,3,5,5,1,None,None,0,
+E00151,2026-03-17,Model 1.2,Image,Instruction Following,Reviewer B,125,5,4,4,1,None,None,0,
+E00152,2026-03-11,Model 1.0,Image,Multi-step Task,Reviewer A,140,5,4,4,1,None,None,0,
+E00153,2026-02-24,Model 1.2,Text,Multi-step Task,Reviewer B,84,4,4,5,1,None,None,0,
+E00154,2026-03-13,Model 1.0,Image,Multi-step Task,Reviewer B,180,2,4,4,0,Instruction Non-Compliance,Medium,0,Instruction Non-Compliance identified during rubric review.
+E00155,2026-03-21,Model 1.0,Image,Summarization,Reviewer C,181,3,3,4,1,None,None,0,
+E00156,2026-02-11,Model 1.1,Text,Multi-step Task,Reviewer A,78,4,5,4,1,None,None,0,
+E00157,2026-02-16,Model 1.0,Image,Classification,Reviewer A,86,4,4,3,1,None,None,0,
+E00158,2026-03-13,Model 1.2,Image,Instruction Following,Reviewer A,147,4,5,5,1,None,None,0,
+E00159,2026-03-13,Model 1.1,Audio,Summarization,Reviewer C,220,3,3,1,0,Logic Error,Low,0,Logic Error identified during rubric review.
+E00160,2026-03-12,Model 1.1,Audio,Multi-step Task,Reviewer A,192,5,5,5,1,None,None,0,
+E00161,2026-02-11,Model 1.2,Audio,Summarization,Reviewer B,185,3,4,4,1,None,None,0,
+E00162,2026-02-18,Model 1.0,Text,Classification,Reviewer B,130,5,5,5,1,None,None,0,
+E00163,2026-02-13,Model 1.0,Image,Summarization,Reviewer B,188,3,3,2,0,Instruction Non-Compliance,Medium,0,Instruction Non-Compliance identified during rubric review.
+E00164,2026-03-13,Model 1.1,Image,Summarization,Reviewer A,170,5,4,4,1,None,None,0,
+E00165,2026-02-16,Model 1.0,Image,Multi-step Task,Reviewer B,168,5,5,5,1,None,None,0,
+E00166,2026-02-14,Model 1.1,Audio,Classification,Reviewer A,197,4,4,4,1,None,None,0,
+E00167,2026-03-11,Model 1.0,Text,Classification,Reviewer B,132,5,5,5,1,None,None,0,
+E00168,2026-03-08,Model 1.2,Text,Classification,Reviewer B,75,4,4,4,1,None,None,0,
+E00169,2026-03-07,Model 1.0,Audio,Factual QA,Reviewer C,199,4,5,5,1,None,None,0,
+E00170,2026-03-14,Model 1.1,Workflow,Instruction Following,Reviewer B,243,1,2,3,0,Logic Error,High,0,Logic Error identified during rubric review.
+E00171,2026-03-27,Model 1.2,Text,Factual QA,Reviewer C,69,3,1,2,0,Hallucination,High,1,Hallucination identified during rubric review.
+E00172,2026-03-21,Model 1.2,Image,Summarization,Reviewer A,135,4,5,5,1,None,None,0,
+E00173,2026-03-14,Model 1.1,Workflow,Classification,Reviewer C,196,5,5,5,1,None,None,0,
+E00174,2026-03-26,Model 1.0,Audio,Instruction Following,Reviewer C,147,5,5,4,1,None,None,0,
+E00175,2026-03-24,Model 1.0,Text,Summarization,Reviewer A,120,4,3,4,0,Incomplete Answer,High,0,Incomplete Answer identified during rubric review.
+E00176,2026-03-23,Model 1.0,Image,Instruction Following,Reviewer B,114,5,5,3,1,None,None,0,
+E00177,2026-03-24,Model 1.0,Image,Classification,Reviewer C,202,4,5,5,1,None,None,0,
+E00178,2026-03-08,Model 1.1,Text,Classification,Reviewer C,126,5,5,5,1,None,None,0,
+E00179,2026-02-18,Model 1.0,Image,Multi-step Task,Reviewer C,160,5,5,5,1,None,None,0,
+E00180,2026-03-10,Model 1.1,Audio,Classification,Reviewer C,204,4,4,4,1,None,None,0,
+E00181,2026-02-25,Model 1.1,Audio,Instruction Following,Reviewer A,147,4,5,5,1,None,None,0,
+E00182,2026-03-25,Model 1.0,Text,Instruction Following,Reviewer C,166,2,2,3,0,Hallucination,Low,1,Hallucination identified during rubric review.
+E00183,2026-03-03,Model 1.2,Audio,Multi-step Task,Reviewer C,208,5,5,4,1,None,None,0,
+E00184,2026-03-14,Model 1.2,Audio,Classification,Reviewer C,205,4,5,5,1,None,None,0,
+E00185,2026-02-08,Model 1.0,Text,Factual QA,Reviewer C,145,5,4,5,1,None,None,0,
+E00186,2026-03-23,Model 1.0,Image,Summarization,Reviewer C,197,5,3,5,1,None,None,0,
+E00187,2026-02-05,Model 1.1,Text,Multi-step Task,Reviewer C,85,5,3,4,1,None,None,0,
+E00188,2026-02-27,Model 1.0,Text,Factual QA,Reviewer C,87,5,4,5,1,None,None,0,
+E00189,2026-03-15,Model 1.2,Audio,Factual QA,Reviewer C,215,2,2,3,0,Incomplete Answer,Medium,0,Incomplete Answer identified during rubric review.
+E00190,2026-03-01,Model 1.1,Text,Multi-step Task,Reviewer B,35,3,5,4,1,None,None,0,
+E00191,2026-03-25,Model 1.2,Image,Multi-step Task,Reviewer A,170,5,5,5,1,None,None,0,
+E00192,2026-03-07,Model 1.2,Text,Classification,Reviewer B,112,3,3,1,0,Incomplete Answer,Medium,0,Incomplete Answer identified during rubric review.
+E00193,2026-02-20,Model 1.1,Image,Multi-step Task,Reviewer B,75,5,4,5,1,None,None,0,
+E00194,2026-03-08,Model 1.0,Text,Classification,Reviewer C,77,5,5,4,1,None,None,0,
+E00195,2026-02-03,Model 1.2,Workflow,Multi-step Task,Reviewer A,255,3,4,5,1,None,None,0,
+E00196,2026-02-10,Model 1.2,Workflow,Factual QA,Reviewer C,223,5,5,5,1,None,None,0,
+E00197,2026-03-02,Model 1.0,Text,Multi-step Task,Reviewer A,78,5,5,4,1,None,None,0,
+E00198,2026-02-18,Model 1.0,Audio,Classification,Reviewer C,155,4,5,5,1,None,None,0,
+E00199,2026-02-10,Model 1.1,Image,Multi-step Task,Reviewer B,144,5,5,5,1,None,None,0,
+E00200,2026-03-28,Model 1.2,Text,Instruction Following,Reviewer C,75,2,3,2,0,Instruction Non-Compliance,Critical,0,Instruction Non-Compliance identified during rubric review.
+E00201,2026-02-14,Model 1.0,Workflow,Summarization,Reviewer C,247,5,4,5,1,None,None,0,
+E00202,2026-02-23,Model 1.0,Audio,Multi-step Task,Reviewer C,167,3,3,2,0,Incomplete Answer,Medium,0,Incomplete Answer identified during rubric review.
+E00203,2026-02-23,Model 1.1,Workflow,Summarization,Reviewer B,175,5,5,4,1,None,None,0,
+E00204,2026-02-04,Model 1.2,Workflow,Summarization,Reviewer C,299,5,4,4,1,None,None,0,
+E00205,2026-03-21,Model 1.0,Text,Instruction Following,Reviewer B,66,5,4,5,1,None,None,0,
+E00206,2026-03-11,Model 1.2,Text,Classification,Reviewer C,172,3,5,4,1,None,None,0,
+E00207,2026-03-10,Model 1.2,Audio,Factual QA,Reviewer B,132,4,5,5,1,None,None,0,
+E00208,2026-03-09,Model 1.1,Text,Multi-step Task,Reviewer B,123,5,4,5,1,None,None,0,
+E00209,2026-02-20,Model 1.1,Workflow,Summarization,Reviewer B,143,2,2,2,0,Logic Error,Medium,0,Logic Error identified during rubric review.
+E00210,2026-02-10,Model 1.1,Audio,Factual QA,Reviewer C,109,4,4,5,1,None,None,0,
+E00211,2026-02-21,Model 1.2,Image,Multi-step Task,Reviewer A,112,5,5,5,1,None,None,0,
+E00212,2026-02-15,Model 1.2,Audio,Factual QA,Reviewer B,143,5,4,4,1,None,None,0,
+E00213,2026-03-20,Model 1.2,Image,Multi-step Task,Reviewer C,143,4,3,4,1,None,None,0,
+E00214,2026-03-24,Model 1.0,Workflow,Instruction Following,Reviewer A,193,1,1,3,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E00215,2026-02-04,Model 1.0,Text,Multi-step Task,Reviewer C,149,5,4,5,1,None,None,0,
+E00216,2026-03-15,Model 1.2,Audio,Multi-step Task,Reviewer B,182,4,4,5,1,None,None,0,
+E00217,2026-02-09,Model 1.1,Audio,Multi-step Task,Reviewer A,147,5,4,5,1,None,None,0,
+E00218,2026-02-26,Model 1.2,Workflow,Classification,Reviewer A,254,1,2,4,0,Incomplete Answer,Low,0,Incomplete Answer identified during rubric review.
+E00219,2026-02-24,Model 1.2,Text,Instruction Following,Reviewer A,98,4,5,4,1,None,None,0,
+E00220,2026-03-18,Model 1.0,Image,Instruction Following,Reviewer A,124,5,4,4,1,None,None,0,
+E00221,2026-02-01,Model 1.2,Text,Multi-step Task,Reviewer C,139,1,3,2,0,Logic Error,High,0,Logic Error identified during rubric review.
+E00222,2026-03-14,Model 1.1,Workflow,Multi-step Task,Reviewer B,237,5,4,5,1,None,None,0,
+E00223,2026-02-28,Model 1.1,Audio,Classification,Reviewer A,237,5,4,5,1,None,None,0,
+E00224,2026-02-15,Model 1.1,Image,Multi-step Task,Reviewer B,182,5,4,5,1,None,None,0,
+E00225,2026-02-18,Model 1.0,Image,Summarization,Reviewer B,144,5,5,4,1,None,None,0,
+E00226,2026-02-18,Model 1.2,Image,Factual QA,Reviewer B,129,5,5,4,1,None,None,0,
+E00227,2026-02-08,Model 1.0,Workflow,Summarization,Reviewer A,245,2,2,2,0,Logic Error,High,0,Logic Error identified during rubric review.
+E00228,2026-03-22,Model 1.0,Image,Classification,Reviewer C,128,4,4,5,1,None,None,0,
+E00229,2026-02-16,Model 1.0,Workflow,Multi-step Task,Reviewer A,240,2,2,3,0,Incomplete Answer,Medium,0,Incomplete Answer identified during rubric review.
+E00230,2026-02-02,Model 1.0,Audio,Multi-step Task,Reviewer C,147,5,4,3,1,None,None,0,
+E00231,2026-02-13,Model 1.0,Workflow,Summarization,Reviewer B,246,5,5,3,1,None,None,0,
+E00232,2026-03-10,Model 1.0,Workflow,Summarization,Reviewer C,144,2,3,3,0,Incomplete Answer,Critical,0,Incomplete Answer identified during rubric review.
+E00233,2026-03-23,Model 1.1,Image,Multi-step Task,Reviewer A,141,5,5,4,1,None,None,0,
+E00234,2026-02-20,Model 1.2,Text,Multi-step Task,Reviewer A,150,2,3,2,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E00235,2026-02-09,Model 1.0,Text,Multi-step Task,Reviewer C,139,1,3,2,0,Instruction Non-Compliance,Critical,0,Instruction Non-Compliance identified during rubric review.
+E00236,2026-03-03,Model 1.0,Text,Multi-step Task,Reviewer A,35,4,5,4,1,None,None,0,
+E00237,2026-03-12,Model 1.0,Image,Summarization,Reviewer A,127,4,4,4,1,None,None,0,
+E00238,2026-02-17,Model 1.2,Text,Classification,Reviewer A,97,4,3,5,1,None,None,0,
+E00239,2026-03-09,Model 1.0,Workflow,Factual QA,Reviewer B,245,1,1,1,0,Instruction Non-Compliance,High,0,Instruction Non-Compliance identified during rubric review.
+E00240,2026-02-04,Model 1.0,Audio,Factual QA,Reviewer C,149,2,2,4,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E00241,2026-03-09,Model 1.2,Text,Summarization,Reviewer C,68,3,2,3,0,Hallucination,High,1,Hallucination identified during rubric review.
+E00242,2026-02-10,Model 1.1,Text,Multi-step Task,Reviewer B,56,5,5,4,1,None,None,0,
+E00243,2026-03-14,Model 1.2,Audio,Summarization,Reviewer A,204,5,3,5,1,None,None,0,
+E00244,2026-03-18,Model 1.2,Text,Classification,Reviewer B,99,5,4,5,1,None,None,0,
+E00245,2026-02-05,Model 1.0,Audio,Multi-step Task,Reviewer C,215,5,4,5,1,None,None,0,
+E00246,2026-03-05,Model 1.1,Workflow,Instruction Following,Reviewer C,255,5,5,5,1,None,None,0,
+E00247,2026-03-19,Model 1.2,Image,Factual QA,Reviewer B,123,3,5,4,1,None,None,0,
+E00248,2026-03-09,Model 1.2,Workflow,Factual QA,Reviewer A,248,5,5,5,1,None,None,0,
+E00249,2026-02-03,Model 1.1,Text,Summarization,Reviewer B,84,5,3,4,1,None,None,0,
+E00250,2026-03-06,Model 1.1,Audio,Classification,Reviewer B,174,2,1,3,0,Instruction Non-Compliance,Medium,0,Instruction Non-Compliance identified during rubric review.
+E00251,2026-03-27,Model 1.0,Text,Instruction Following,Reviewer A,91,2,3,2,0,Instruction Non-Compliance,High,0,Instruction Non-Compliance identified during rubric review.
+E00252,2026-03-04,Model 1.2,Image,Factual QA,Reviewer B,119,5,5,4,1,None,None,0,
+E00253,2026-03-19,Model 1.1,Text,Factual QA,Reviewer A,82,5,5,4,1,None,None,0,
+E00254,2026-03-04,Model 1.0,Text,Summarization,Reviewer B,168,5,4,5,1,None,None,0,
+E00255,2026-03-06,Model 1.0,Audio,Factual QA,Reviewer C,188,4,4,5,1,None,None,0,
+E00256,2026-02-14,Model 1.1,Image,Summarization,Reviewer A,121,2,2,4,0,Instruction Non-Compliance,High,0,Instruction Non-Compliance identified during rubric review.
+E00257,2026-03-08,Model 1.0,Text,Classification,Reviewer A,158,2,3,2,0,Instruction Non-Compliance,Low,0,Instruction Non-Compliance identified during rubric review.
+E00258,2026-02-11,Model 1.2,Text,Multi-step Task,Reviewer C,159,3,3,2,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E00259,2026-02-11,Model 1.1,Workflow,Multi-step Task,Reviewer A,233,2,2,3,0,Logic Error,Low,0,Logic Error identified during rubric review.
+E00260,2026-03-26,Model 1.1,Image,Instruction Following,Reviewer A,159,4,3,5,1,None,None,0,
+E00261,2026-02-18,Model 1.1,Workflow,Factual QA,Reviewer B,303,3,1,2,0,Incomplete Answer,Medium,0,Incomplete Answer identified during rubric review.
+E00262,2026-02-09,Model 1.2,Text,Multi-step Task,Reviewer A,130,5,4,5,1,None,None,0,
+E00263,2026-03-28,Model 1.2,Workflow,Classification,Reviewer C,263,5,4,5,1,None,None,0,
+E00264,2026-02-12,Model 1.0,Text,Factual QA,Reviewer C,116,4,5,5,1,None,None,0,
+E00265,2026-02-24,Model 1.1,Audio,Factual QA,Reviewer A,199,3,2,2,0,Logic Error,Critical,0,Logic Error identified during rubric review.
+E00266,2026-02-11,Model 1.0,Workflow,Instruction Following,Reviewer B,220,2,2,1,0,Logic Error,Medium,0,Logic Error identified during rubric review.
+E00267,2026-02-10,Model 1.1,Workflow,Instruction Following,Reviewer C,210,3,2,1,0,Formatting Error,Low,0,Formatting Error identified during rubric review.
+E00268,2026-02-04,Model 1.0,Image,Multi-step Task,Reviewer C,96,5,4,5,1,None,None,0,
+E00269,2026-02-13,Model 1.1,Audio,Instruction Following,Reviewer B,184,1,3,3,0,Instruction Non-Compliance,Medium,0,Instruction Non-Compliance identified during rubric review.
+E00270,2026-03-22,Model 1.2,Workflow,Classification,Reviewer C,229,4,1,2,0,Instruction Non-Compliance,Medium,0,Instruction Non-Compliance identified during rubric review.
+E00271,2026-03-07,Model 1.2,Audio,Summarization,Reviewer C,174,5,5,5,1,None,None,0,
+E00272,2026-03-09,Model 1.0,Text,Instruction Following,Reviewer A,80,5,5,3,1,None,None,0,
+E00273,2026-02-27,Model 1.0,Audio,Summarization,Reviewer B,218,3,3,2,0,Instruction Non-Compliance,Medium,0,Instruction Non-Compliance identified during rubric review.
+E00274,2026-03-20,Model 1.1,Workflow,Factual QA,Reviewer B,199,5,5,5,1,None,None,0,
+E00275,2026-03-28,Model 1.2,Image,Instruction Following,Reviewer A,185,4,5,5,1,None,None,0,
+E00276,2026-02-12,Model 1.2,Text,Summarization,Reviewer B,74,5,4,4,1,None,None,0,
+E00277,2026-02-04,Model 1.1,Text,Factual QA,Reviewer A,87,1,3,4,0,Logic Error,Medium,0,Logic Error identified during rubric review.
+E00278,2026-02-11,Model 1.0,Text,Multi-step Task,Reviewer B,85,3,2,2,0,Incomplete Answer,Low,0,Incomplete Answer identified during rubric review.
+E00279,2026-03-06,Model 1.2,Image,Summarization,Reviewer C,170,5,4,5,1,None,None,0,
+E00280,2026-02-20,Model 1.2,Image,Multi-step Task,Reviewer A,111,5,4,4,1,None,None,0,
+E00281,2026-03-15,Model 1.2,Audio,Factual QA,Reviewer C,207,4,3,4,0,Formatting Error,Medium,0,Formatting Error identified during rubric review.
+E00282,2026-02-26,Model 1.1,Image,Multi-step Task,Reviewer B,155,4,3,3,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E00283,2026-03-26,Model 1.1,Text,Multi-step Task,Reviewer C,98,5,5,5,1,None,None,0,
+E00284,2026-03-16,Model 1.0,Text,Summarization,Reviewer C,85,1,1,3,0,Logic Error,Medium,0,Logic Error identified during rubric review.
+E00285,2026-02-15,Model 1.2,Image,Factual QA,Reviewer A,199,2,3,3,0,Instruction Non-Compliance,Critical,0,Instruction Non-Compliance identified during rubric review.
+E00286,2026-02-19,Model 1.0,Image,Classification,Reviewer A,157,2,3,2,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E00287,2026-03-20,Model 1.1,Image,Multi-step Task,Reviewer C,210,3,5,4,1,None,None,0,
+E00288,2026-02-28,Model 1.1,Text,Factual QA,Reviewer C,94,4,3,5,1,None,None,0,
+E00289,2026-03-09,Model 1.2,Image,Summarization,Reviewer A,137,5,4,5,1,None,None,0,
+E00290,2026-03-21,Model 1.2,Workflow,Multi-step Task,Reviewer A,230,4,4,3,1,None,None,0,
+E00291,2026-03-22,Model 1.1,Workflow,Classification,Reviewer C,265,1,1,3,0,Hallucination,High,1,Hallucination identified during rubric review.
+E00292,2026-03-12,Model 1.1,Text,Summarization,Reviewer B,191,5,5,5,1,None,None,0,
+E00293,2026-02-02,Model 1.1,Image,Classification,Reviewer B,180,3,1,3,0,Logic Error,High,0,Logic Error identified during rubric review.
+E00294,2026-02-07,Model 1.1,Workflow,Factual QA,Reviewer B,326,2,2,2,0,Instruction Non-Compliance,High,0,Instruction Non-Compliance identified during rubric review.
+E00295,2026-02-10,Model 1.2,Text,Multi-step Task,Reviewer A,117,5,5,4,1,None,None,0,
+E00296,2026-02-11,Model 1.0,Image,Multi-step Task,Reviewer B,115,4,5,5,1,None,None,0,
+E00297,2026-02-09,Model 1.0,Workflow,Instruction Following,Reviewer C,177,4,4,5,1,None,None,0,
+E00298,2026-03-28,Model 1.2,Text,Multi-step Task,Reviewer B,66,5,3,3,1,None,None,0,
+E00299,2026-03-10,Model 1.1,Text,Multi-step Task,Reviewer A,77,4,4,4,1,None,None,0,
+E00300,2026-03-04,Model 1.1,Image,Instruction Following,Reviewer C,198,5,5,5,1,None,None,0,
+E00301,2026-02-05,Model 1.2,Text,Factual QA,Reviewer A,63,5,3,5,1,None,None,0,
+E00302,2026-03-12,Model 1.1,Workflow,Multi-step Task,Reviewer A,247,2,1,2,0,Instruction Non-Compliance,Low,0,Instruction Non-Compliance identified during rubric review.
+E00303,2026-02-11,Model 1.1,Text,Summarization,Reviewer A,124,4,4,4,1,None,None,0,
+E00304,2026-03-17,Model 1.1,Text,Multi-step Task,Reviewer B,170,4,3,5,1,None,None,0,
+E00305,2026-03-08,Model 1.0,Text,Summarization,Reviewer C,120,3,4,3,1,None,None,0,
+E00306,2026-03-28,Model 1.1,Audio,Classification,Reviewer B,205,1,3,2,0,Instruction Non-Compliance,Medium,0,Instruction Non-Compliance identified during rubric review.
+E00307,2026-03-16,Model 1.1,Workflow,Classification,Reviewer B,224,3,2,2,0,Instruction Non-Compliance,High,0,Instruction Non-Compliance identified during rubric review.
+E00308,2026-03-22,Model 1.0,Text,Factual QA,Reviewer C,135,5,5,5,1,None,None,0,
+E00309,2026-02-21,Model 1.1,Audio,Factual QA,Reviewer A,144,1,1,4,0,Incomplete Answer,Medium,0,Incomplete Answer identified during rubric review.
+E00310,2026-03-19,Model 1.0,Text,Instruction Following,Reviewer A,165,5,5,4,1,None,None,0,
+E00311,2026-03-06,Model 1.0,Image,Multi-step Task,Reviewer C,162,1,2,1,0,Logic Error,High,0,Logic Error identified during rubric review.
+E00312,2026-03-20,Model 1.0,Image,Multi-step Task,Reviewer B,171,3,4,4,1,None,None,0,
+E00313,2026-02-24,Model 1.2,Text,Instruction Following,Reviewer B,128,4,4,4,1,None,None,0,
+E00314,2026-02-09,Model 1.2,Text,Instruction Following,Reviewer C,126,5,5,4,1,None,None,0,
+E00315,2026-02-18,Model 1.1,Workflow,Classification,Reviewer C,257,5,5,5,1,None,None,0,
+E00316,2026-03-02,Model 1.2,Text,Factual QA,Reviewer C,127,3,4,5,1,None,None,0,
+E00317,2026-02-25,Model 1.1,Workflow,Factual QA,Reviewer A,114,5,3,5,1,None,None,0,
+E00318,2026-03-21,Model 1.0,Image,Instruction Following,Reviewer A,130,5,5,3,1,None,None,0,
+E00319,2026-03-02,Model 1.2,Workflow,Classification,Reviewer A,247,5,5,5,1,None,None,0,
+E00320,2026-02-04,Model 1.2,Audio,Factual QA,Reviewer C,192,3,5,5,1,None,None,0,
+E00321,2026-02-06,Model 1.2,Image,Factual QA,Reviewer C,194,3,4,5,1,None,None,0,
+E00322,2026-03-23,Model 1.1,Text,Summarization,Reviewer C,35,4,5,5,1,None,None,0,
+E00323,2026-02-15,Model 1.0,Audio,Classification,Reviewer A,119,5,4,5,1,None,None,0,
+E00324,2026-03-07,Model 1.0,Text,Factual QA,Reviewer B,44,4,4,5,1,None,None,0,
+E00325,2026-02-25,Model 1.1,Workflow,Multi-step Task,Reviewer B,200,5,5,4,1,None,None,0,
+E00326,2026-02-08,Model 1.2,Text,Instruction Following,Reviewer C,106,5,4,4,1,None,None,0,
+E00327,2026-02-12,Model 1.1,Text,Factual QA,Reviewer A,105,5,5,4,1,None,None,0,
+E00328,2026-02-17,Model 1.2,Audio,Classification,Reviewer A,196,5,5,5,1,None,None,0,
+E00329,2026-02-26,Model 1.1,Image,Classification,Reviewer A,97,4,4,5,1,None,None,0,
+E00330,2026-02-27,Model 1.0,Image,Summarization,Reviewer C,160,5,4,5,1,None,None,0,
+E00331,2026-02-09,Model 1.0,Text,Classification,Reviewer B,108,5,4,5,1,None,None,0,
+E00332,2026-02-24,Model 1.0,Audio,Instruction Following,Reviewer C,191,5,4,5,1,None,None,0,
+E00333,2026-03-02,Model 1.2,Workflow,Instruction Following,Reviewer A,286,5,4,5,1,None,None,0,
+E00334,2026-02-18,Model 1.0,Workflow,Multi-step Task,Reviewer C,168,5,4,5,1,None,None,0,
+E00335,2026-03-24,Model 1.2,Workflow,Factual QA,Reviewer A,238,3,4,4,1,None,None,0,
+E00336,2026-02-06,Model 1.2,Workflow,Multi-step Task,Reviewer C,224,4,3,5,1,None,None,0,
+E00337,2026-02-15,Model 1.0,Audio,Multi-step Task,Reviewer C,263,5,5,5,1,None,None,0,
+E00338,2026-02-24,Model 1.2,Text,Classification,Reviewer B,84,5,5,4,1,None,None,0,
+E00339,2026-02-26,Model 1.0,Workflow,Classification,Reviewer A,290,2,3,3,0,Hallucination,Critical,1,Hallucination identified during rubric review.
+E00340,2026-03-05,Model 1.0,Image,Factual QA,Reviewer A,90,3,2,3,0,Formatting Error,High,0,Formatting Error identified during rubric review.
+E00341,2026-02-17,Model 1.2,Text,Multi-step Task,Reviewer B,117,1,3,4,0,Instruction Non-Compliance,High,0,Instruction Non-Compliance identified during rubric review.
+E00342,2026-02-28,Model 1.1,Text,Factual QA,Reviewer C,83,3,3,3,0,Logic Error,High,0,Logic Error identified during rubric review.
+E00343,2026-02-23,Model 1.2,Workflow,Classification,Reviewer C,253,4,4,5,1,None,None,0,
+E00344,2026-02-13,Model 1.2,Audio,Classification,Reviewer C,143,4,3,5,1,None,None,0,
+E00345,2026-03-24,Model 1.0,Workflow,Classification,Reviewer C,233,2,2,3,0,Incomplete Answer,High,0,Incomplete Answer identified during rubric review.
+E00346,2026-02-03,Model 1.0,Image,Summarization,Reviewer A,76,1,3,3,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E00347,2026-03-06,Model 1.0,Text,Summarization,Reviewer B,92,4,5,4,1,None,None,0,
+E00348,2026-02-08,Model 1.2,Workflow,Summarization,Reviewer B,215,4,5,5,1,None,None,0,
+E00349,2026-03-23,Model 1.0,Image,Multi-step Task,Reviewer A,82,3,3,3,0,Incomplete Answer,Medium,0,Incomplete Answer identified during rubric review.
+E00350,2026-02-09,Model 1.0,Audio,Classification,Reviewer C,197,4,5,4,1,None,None,0,
+E00351,2026-02-25,Model 1.2,Text,Instruction Following,Reviewer B,35,5,5,5,1,None,None,0,
+E00352,2026-02-03,Model 1.1,Text,Factual QA,Reviewer C,114,5,5,4,1,None,None,0,
+E00353,2026-02-19,Model 1.1,Text,Multi-step Task,Reviewer B,91,2,3,2,0,Instruction Non-Compliance,High,0,Instruction Non-Compliance identified during rubric review.
+E00354,2026-02-03,Model 1.2,Workflow,Instruction Following,Reviewer A,207,5,5,4,1,None,None,0,
+E00355,2026-02-24,Model 1.1,Workflow,Summarization,Reviewer C,240,4,5,4,1,None,None,0,
+E00356,2026-03-07,Model 1.2,Text,Instruction Following,Reviewer B,113,3,3,2,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E00357,2026-03-14,Model 1.0,Text,Instruction Following,Reviewer C,121,4,5,4,1,None,None,0,
+E00358,2026-02-13,Model 1.0,Image,Multi-step Task,Reviewer C,136,4,4,5,1,None,None,0,
+E00359,2026-02-16,Model 1.2,Image,Summarization,Reviewer B,65,5,5,5,1,None,None,0,
+E00360,2026-02-26,Model 1.0,Image,Instruction Following,Reviewer C,160,4,3,5,1,None,None,0,
+E00361,2026-02-01,Model 1.2,Image,Factual QA,Reviewer C,124,5,5,5,1,None,None,0,
+E00362,2026-03-19,Model 1.0,Audio,Summarization,Reviewer A,183,2,3,3,0,Incomplete Answer,Medium,0,Incomplete Answer identified during rubric review.
+E00363,2026-02-18,Model 1.1,Workflow,Summarization,Reviewer B,217,5,4,5,1,None,None,0,
+E00364,2026-02-28,Model 1.2,Image,Factual QA,Reviewer B,92,5,3,5,1,None,None,0,
+E00365,2026-03-25,Model 1.0,Image,Instruction Following,Reviewer A,90,3,3,3,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E00366,2026-03-10,Model 1.0,Text,Summarization,Reviewer A,35,5,4,3,1,None,None,0,
+E00367,2026-03-01,Model 1.2,Image,Summarization,Reviewer C,125,2,2,2,0,Logic Error,Medium,0,Logic Error identified during rubric review.
+E00368,2026-02-01,Model 1.2,Image,Summarization,Reviewer A,175,3,4,5,1,None,None,0,
+E00369,2026-02-06,Model 1.2,Text,Factual QA,Reviewer A,113,3,3,3,0,Hallucination,High,1,Hallucination identified during rubric review.
+E00370,2026-03-17,Model 1.1,Workflow,Instruction Following,Reviewer B,204,5,5,4,1,None,None,0,
+E00371,2026-03-01,Model 1.1,Workflow,Instruction Following,Reviewer B,188,3,1,3,0,Incomplete Answer,Low,0,Incomplete Answer identified during rubric review.
+E00372,2026-02-20,Model 1.0,Image,Summarization,Reviewer A,79,2,3,2,0,Instruction Non-Compliance,Medium,0,Instruction Non-Compliance identified during rubric review.
+E00373,2026-03-01,Model 1.0,Image,Summarization,Reviewer B,173,4,4,5,1,None,None,0,
+E00374,2026-03-03,Model 1.2,Text,Summarization,Reviewer C,114,4,4,5,1,None,None,0,
+E00375,2026-03-07,Model 1.0,Text,Factual QA,Reviewer C,118,4,4,5,1,None,None,0,
+E00376,2026-02-01,Model 1.1,Text,Summarization,Reviewer A,111,5,3,4,1,None,None,0,
+E00377,2026-03-27,Model 1.2,Workflow,Summarization,Reviewer B,228,4,2,3,0,Logic Error,Low,0,Logic Error identified during rubric review.
+E00378,2026-02-21,Model 1.0,Image,Instruction Following,Reviewer C,167,5,5,5,1,None,None,0,
+E00379,2026-03-16,Model 1.0,Audio,Summarization,Reviewer B,258,4,1,4,0,Incomplete Answer,High,0,Incomplete Answer identified during rubric review.
+E00380,2026-02-28,Model 1.1,Audio,Classification,Reviewer A,188,4,5,5,1,None,None,0,
+E00381,2026-02-28,Model 1.2,Text,Multi-step Task,Reviewer A,83,3,1,3,0,Incomplete Answer,High,0,Incomplete Answer identified during rubric review.
+E00382,2026-02-26,Model 1.2,Workflow,Factual QA,Reviewer C,213,5,4,3,1,None,None,0,
+E00383,2026-03-02,Model 1.2,Text,Multi-step Task,Reviewer A,90,4,5,5,1,None,None,0,
+E00384,2026-03-25,Model 1.2,Text,Factual QA,Reviewer A,141,5,5,5,1,None,None,0,
+E00385,2026-03-20,Model 1.2,Workflow,Instruction Following,Reviewer B,173,5,5,4,1,None,None,0,
+E00386,2026-03-22,Model 1.0,Image,Factual QA,Reviewer B,198,2,2,2,0,Instruction Non-Compliance,High,0,Instruction Non-Compliance identified during rubric review.
+E00387,2026-02-19,Model 1.2,Workflow,Classification,Reviewer A,191,5,3,5,1,None,None,0,
+E00388,2026-02-20,Model 1.2,Workflow,Instruction Following,Reviewer C,243,5,3,5,1,None,None,0,
+E00389,2026-03-11,Model 1.2,Text,Multi-step Task,Reviewer B,72,5,3,4,1,None,None,0,
+E00390,2026-03-16,Model 1.2,Image,Multi-step Task,Reviewer A,117,4,5,4,1,None,None,0,
+E00391,2026-03-20,Model 1.1,Workflow,Instruction Following,Reviewer A,239,2,3,2,0,Incomplete Answer,Low,0,Incomplete Answer identified during rubric review.
+E00392,2026-03-08,Model 1.0,Workflow,Instruction Following,Reviewer B,243,3,2,2,0,Instruction Non-Compliance,Low,0,Instruction Non-Compliance identified during rubric review.
+E00393,2026-02-20,Model 1.0,Audio,Multi-step Task,Reviewer C,103,3,2,2,0,Logic Error,High,0,Logic Error identified during rubric review.
+E00394,2026-02-10,Model 1.1,Text,Summarization,Reviewer B,122,4,3,5,1,None,None,0,
+E00395,2026-02-11,Model 1.0,Image,Multi-step Task,Reviewer C,100,5,4,5,1,None,None,0,
+E00396,2026-03-18,Model 1.0,Workflow,Factual QA,Reviewer B,238,4,3,2,0,Instruction Non-Compliance,Medium,0,Instruction Non-Compliance identified during rubric review.
+E00397,2026-03-05,Model 1.1,Workflow,Multi-step Task,Reviewer C,169,4,5,5,1,None,None,0,
+E00398,2026-02-22,Model 1.2,Audio,Factual QA,Reviewer A,201,1,2,3,0,Logic Error,Medium,0,Logic Error identified during rubric review.
+E00399,2026-03-15,Model 1.2,Text,Summarization,Reviewer A,111,4,4,5,1,None,None,0,
+E00400,2026-02-19,Model 1.0,Text,Multi-step Task,Reviewer A,36,4,5,4,1,None,None,0,
+E00401,2026-02-04,Model 1.0,Workflow,Summarization,Reviewer C,196,2,3,4,0,Formatting Error,Low,0,Formatting Error identified during rubric review.
+E00402,2026-02-03,Model 1.2,Text,Summarization,Reviewer C,94,3,1,3,0,Incomplete Answer,Medium,0,Incomplete Answer identified during rubric review.
+E00403,2026-02-02,Model 1.2,Workflow,Summarization,Reviewer B,252,5,5,5,1,None,None,0,
+E00404,2026-03-26,Model 1.2,Image,Multi-step Task,Reviewer A,139,5,5,5,1,None,None,0,
+E00405,2026-02-16,Model 1.2,Text,Multi-step Task,Reviewer B,161,5,4,4,1,None,None,0,
+E00406,2026-02-14,Model 1.2,Image,Summarization,Reviewer A,152,1,1,2,0,Formatting Error,High,0,Formatting Error identified during rubric review.
+E00407,2026-02-04,Model 1.2,Audio,Multi-step Task,Reviewer B,159,4,4,1,0,Instruction Non-Compliance,Critical,0,Instruction Non-Compliance identified during rubric review.
+E00408,2026-02-22,Model 1.0,Text,Factual QA,Reviewer B,132,1,3,2,0,Logic Error,Medium,0,Logic Error identified during rubric review.
+E00409,2026-02-28,Model 1.1,Image,Instruction Following,Reviewer C,66,5,4,5,1,None,None,0,
+E00410,2026-02-02,Model 1.0,Image,Summarization,Reviewer C,148,3,2,2,0,Instruction Non-Compliance,Medium,0,Instruction Non-Compliance identified during rubric review.
+E00411,2026-03-09,Model 1.1,Text,Multi-step Task,Reviewer C,109,2,4,3,0,Logic Error,Medium,0,Logic Error identified during rubric review.
+E00412,2026-03-05,Model 1.2,Workflow,Summarization,Reviewer B,277,2,3,3,0,Logic Error,High,0,Logic Error identified during rubric review.
+E00413,2026-03-21,Model 1.2,Audio,Multi-step Task,Reviewer A,241,5,4,5,1,None,None,0,
+E00414,2026-02-12,Model 1.0,Image,Classification,Reviewer C,152,4,3,2,0,Incomplete Answer,Critical,0,Incomplete Answer identified during rubric review.
+E00415,2026-03-10,Model 1.1,Workflow,Factual QA,Reviewer B,237,5,5,5,1,None,None,0,
+E00416,2026-02-22,Model 1.1,Image,Classification,Reviewer C,70,5,3,5,1,None,None,0,
+E00417,2026-03-03,Model 1.2,Workflow,Instruction Following,Reviewer A,197,4,5,4,1,None,None,0,
+E00418,2026-03-15,Model 1.2,Workflow,Summarization,Reviewer C,283,3,2,3,0,Logic Error,Low,0,Logic Error identified during rubric review.
+E00419,2026-02-17,Model 1.0,Workflow,Summarization,Reviewer C,247,4,5,5,1,None,None,0,
+E00420,2026-02-11,Model 1.1,Text,Summarization,Reviewer B,35,2,3,2,0,Logic Error,Medium,0,Logic Error identified during rubric review.
+E00421,2026-03-22,Model 1.0,Image,Classification,Reviewer A,117,5,4,5,1,None,None,0,
+E00422,2026-03-18,Model 1.1,Workflow,Classification,Reviewer C,236,3,4,4,1,None,None,0,
+E00423,2026-02-15,Model 1.1,Image,Summarization,Reviewer A,125,5,4,5,1,None,None,0,
+E00424,2026-03-21,Model 1.1,Audio,Summarization,Reviewer A,183,4,2,1,0,Logic Error,High,0,Logic Error identified during rubric review.
+E00425,2026-02-08,Model 1.1,Image,Factual QA,Reviewer B,124,5,5,5,1,None,None,0,
+E00426,2026-03-05,Model 1.0,Text,Summarization,Reviewer B,116,5,4,4,1,None,None,0,
+E00427,2026-02-06,Model 1.1,Audio,Summarization,Reviewer B,131,3,2,1,0,Hallucination,High,1,Hallucination identified during rubric review.
+E00428,2026-02-05,Model 1.2,Image,Summarization,Reviewer A,60,5,4,5,1,None,None,0,
+E00429,2026-02-08,Model 1.1,Text,Classification,Reviewer B,167,4,3,5,1,None,None,0,
+E00430,2026-02-10,Model 1.0,Image,Factual QA,Reviewer C,151,4,1,4,0,Logic Error,Medium,0,Logic Error identified during rubric review.
+E00431,2026-03-26,Model 1.2,Workflow,Instruction Following,Reviewer B,242,4,5,5,1,None,None,0,
+E00432,2026-02-28,Model 1.1,Text,Instruction Following,Reviewer C,153,4,5,5,1,None,None,0,
+E00433,2026-03-23,Model 1.2,Text,Factual QA,Reviewer A,96,4,4,3,1,None,None,0,
+E00434,2026-02-01,Model 1.2,Image,Multi-step Task,Reviewer C,50,4,5,4,1,None,None,0,
+E00435,2026-03-16,Model 1.2,Workflow,Factual QA,Reviewer C,192,1,2,1,0,Logic Error,Medium,0,Logic Error identified during rubric review.
+E00436,2026-03-03,Model 1.0,Text,Classification,Reviewer B,136,5,5,3,1,None,None,0,
+E00437,2026-02-16,Model 1.0,Audio,Multi-step Task,Reviewer B,132,5,4,4,1,None,None,0,
+E00438,2026-03-21,Model 1.0,Text,Instruction Following,Reviewer A,35,2,2,2,0,Hallucination,Critical,1,Hallucination identified during rubric review.
+E00439,2026-03-16,Model 1.1,Workflow,Instruction Following,Reviewer C,254,4,3,4,1,None,None,0,
+E00440,2026-02-03,Model 1.0,Audio,Classification,Reviewer B,174,4,4,5,1,None,None,0,
+E00441,2026-02-21,Model 1.0,Audio,Instruction Following,Reviewer C,252,4,4,5,1,None,None,0,
+E00442,2026-03-02,Model 1.1,Workflow,Factual QA,Reviewer A,226,4,4,5,1,None,None,0,
+E00443,2026-02-13,Model 1.1,Text,Classification,Reviewer C,105,4,4,5,1,None,None,0,
+E00444,2026-02-19,Model 1.1,Image,Classification,Reviewer C,192,3,4,3,0,Logic Error,High,0,Logic Error identified during rubric review.
+E00445,2026-03-18,Model 1.1,Text,Summarization,Reviewer A,101,4,5,5,1,None,None,0,
+E00446,2026-02-15,Model 1.0,Image,Summarization,Reviewer A,112,4,2,3,0,Incomplete Answer,Medium,0,Incomplete Answer identified during rubric review.
+E00447,2026-02-27,Model 1.2,Audio,Classification,Reviewer A,186,1,2,1,0,Formatting Error,High,0,Formatting Error identified during rubric review.
+E00448,2026-03-05,Model 1.1,Audio,Classification,Reviewer B,209,5,4,5,1,None,None,0,
+E00449,2026-02-10,Model 1.0,Workflow,Factual QA,Reviewer A,251,3,3,4,0,Incomplete Answer,High,0,Incomplete Answer identified during rubric review.
+E00450,2026-02-01,Model 1.2,Text,Factual QA,Reviewer C,113,4,5,4,1,None,None,0,
+E00451,2026-03-16,Model 1.1,Text,Multi-step Task,Reviewer C,125,3,3,3,0,Instruction Non-Compliance,Medium,0,Instruction Non-Compliance identified during rubric review.
+E00452,2026-03-02,Model 1.0,Audio,Summarization,Reviewer B,107,4,5,4,1,None,None,0,
+E00453,2026-02-17,Model 1.1,Workflow,Instruction Following,Reviewer B,196,4,5,4,1,None,None,0,
+E00454,2026-02-16,Model 1.0,Text,Summarization,Reviewer C,152,5,5,5,1,None,None,0,
+E00455,2026-03-18,Model 1.1,Audio,Instruction Following,Reviewer C,123,5,5,5,1,None,None,0,
+E00456,2026-02-25,Model 1.0,Image,Classification,Reviewer A,155,5,5,5,1,None,None,0,
+E00457,2026-03-21,Model 1.0,Audio,Multi-step Task,Reviewer A,187,5,5,5,1,None,None,0,
+E00458,2026-03-27,Model 1.1,Workflow,Multi-step Task,Reviewer C,176,1,3,3,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E00459,2026-03-08,Model 1.2,Audio,Classification,Reviewer B,156,5,5,5,1,None,None,0,
+E00460,2026-02-27,Model 1.2,Workflow,Instruction Following,Reviewer A,268,4,5,5,1,None,None,0,
+E00461,2026-02-17,Model 1.2,Workflow,Summarization,Reviewer C,252,5,5,4,1,None,None,0,
+E00462,2026-02-11,Model 1.1,Workflow,Factual QA,Reviewer A,204,5,4,5,1,None,None,0,
+E00463,2026-03-11,Model 1.2,Image,Factual QA,Reviewer C,184,1,2,3,0,Logic Error,High,0,Logic Error identified during rubric review.
+E00464,2026-03-28,Model 1.0,Workflow,Instruction Following,Reviewer B,219,4,5,4,1,None,None,0,
+E00465,2026-03-26,Model 1.2,Text,Summarization,Reviewer B,124,5,5,5,1,None,None,0,
+E00466,2026-03-03,Model 1.0,Text,Classification,Reviewer C,89,5,4,4,1,None,None,0,
+E00467,2026-02-09,Model 1.0,Text,Instruction Following,Reviewer C,98,1,4,3,0,Logic Error,High,0,Logic Error identified during rubric review.
+E00468,2026-02-13,Model 1.2,Workflow,Classification,Reviewer B,217,5,5,5,1,None,None,0,
+E00469,2026-03-26,Model 1.1,Image,Multi-step Task,Reviewer C,210,4,5,5,1,None,None,0,
+E00470,2026-02-10,Model 1.1,Image,Instruction Following,Reviewer B,116,5,5,4,1,None,None,0,
+E00471,2026-02-12,Model 1.2,Image,Classification,Reviewer B,126,5,4,5,1,None,None,0,
+E00472,2026-03-01,Model 1.0,Audio,Multi-step Task,Reviewer B,143,5,5,5,1,None,None,0,
+E00473,2026-02-13,Model 1.1,Text,Multi-step Task,Reviewer A,85,4,3,4,1,None,None,0,
+E00474,2026-03-27,Model 1.2,Text,Instruction Following,Reviewer A,48,2,2,3,0,Instruction Non-Compliance,Medium,0,Instruction Non-Compliance identified during rubric review.
+E00475,2026-03-07,Model 1.1,Audio,Multi-step Task,Reviewer B,133,5,5,5,1,None,None,0,
+E00476,2026-03-22,Model 1.1,Workflow,Classification,Reviewer B,244,1,2,3,0,Formatting Error,Medium,0,Formatting Error identified during rubric review.
+E00477,2026-02-08,Model 1.1,Text,Classification,Reviewer B,150,5,5,5,1,None,None,0,
+E00478,2026-02-26,Model 1.2,Workflow,Instruction Following,Reviewer C,213,4,2,3,0,Logic Error,Medium,0,Logic Error identified during rubric review.
+E00479,2026-03-11,Model 1.0,Text,Instruction Following,Reviewer A,65,4,5,5,1,None,None,0,
+E00480,2026-03-02,Model 1.0,Text,Multi-step Task,Reviewer C,138,4,3,5,1,None,None,0,
+E00481,2026-02-09,Model 1.2,Text,Factual QA,Reviewer C,105,2,3,2,0,Instruction Non-Compliance,Low,0,Instruction Non-Compliance identified during rubric review.
+E00482,2026-02-05,Model 1.2,Workflow,Factual QA,Reviewer C,218,4,5,4,1,None,None,0,
+E00483,2026-02-23,Model 1.2,Text,Multi-step Task,Reviewer C,69,4,5,5,1,None,None,0,
+E00484,2026-03-04,Model 1.2,Text,Summarization,Reviewer C,35,5,5,5,1,None,None,0,
+E00485,2026-02-28,Model 1.2,Workflow,Factual QA,Reviewer C,292,4,4,5,1,None,None,0,
+E00486,2026-02-05,Model 1.0,Image,Classification,Reviewer B,178,5,4,4,1,None,None,0,
+E00487,2026-03-09,Model 1.2,Text,Summarization,Reviewer C,135,5,5,5,1,None,None,0,
+E00488,2026-02-24,Model 1.0,Audio,Classification,Reviewer A,162,5,5,5,1,None,None,0,
+E00489,2026-02-18,Model 1.2,Text,Factual QA,Reviewer A,122,5,4,5,1,None,None,0,
+E00490,2026-02-26,Model 1.2,Image,Summarization,Reviewer A,187,4,4,5,1,None,None,0,
+E00491,2026-03-15,Model 1.0,Image,Instruction Following,Reviewer C,115,2,2,3,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E00492,2026-02-06,Model 1.1,Audio,Classification,Reviewer A,204,3,1,2,0,Hallucination,Low,1,Hallucination identified during rubric review.
+E00493,2026-03-14,Model 1.2,Audio,Multi-step Task,Reviewer C,205,5,4,5,1,None,None,0,
+E00494,2026-02-01,Model 1.1,Workflow,Classification,Reviewer A,185,4,5,3,1,None,None,0,
+E00495,2026-02-02,Model 1.2,Text,Summarization,Reviewer C,86,3,2,4,0,Hallucination,High,1,Hallucination identified during rubric review.
+E00496,2026-02-15,Model 1.1,Text,Factual QA,Reviewer B,164,5,5,5,1,None,None,0,
+E00497,2026-02-07,Model 1.1,Text,Factual QA,Reviewer A,136,4,5,4,1,None,None,0,
+E00498,2026-02-23,Model 1.1,Image,Summarization,Reviewer B,193,5,3,5,1,None,None,0,
+E00499,2026-03-13,Model 1.2,Text,Factual QA,Reviewer B,116,4,5,4,1,None,None,0,
+E00500,2026-03-02,Model 1.1,Audio,Instruction Following,Reviewer C,176,5,4,5,1,None,None,0,
+E00501,2026-03-01,Model 1.0,Text,Summarization,Reviewer A,99,5,4,4,1,None,None,0,
+E00502,2026-02-09,Model 1.0,Text,Classification,Reviewer A,52,5,4,4,1,None,None,0,
+E00503,2026-03-10,Model 1.2,Image,Multi-step Task,Reviewer A,110,5,4,5,1,None,None,0,
+E00504,2026-02-08,Model 1.2,Image,Summarization,Reviewer B,137,5,5,5,1,None,None,0,
+E00505,2026-02-02,Model 1.0,Audio,Classification,Reviewer B,98,4,3,4,1,None,None,0,
+E00506,2026-02-14,Model 1.0,Image,Instruction Following,Reviewer C,173,5,4,4,1,None,None,0,
+E00507,2026-03-08,Model 1.2,Audio,Summarization,Reviewer C,158,5,4,4,1,None,None,0,
+E00508,2026-03-09,Model 1.2,Text,Instruction Following,Reviewer B,88,5,5,5,1,None,None,0,
+E00509,2026-03-17,Model 1.1,Audio,Summarization,Reviewer B,186,5,3,3,1,None,None,0,
+E00510,2026-02-24,Model 1.1,Text,Factual QA,Reviewer C,102,5,3,5,1,None,None,0,
+E00511,2026-03-17,Model 1.0,Audio,Summarization,Reviewer C,192,5,4,4,1,None,None,0,
+E00512,2026-03-03,Model 1.1,Audio,Classification,Reviewer A,202,1,3,2,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E00513,2026-02-09,Model 1.1,Image,Classification,Reviewer A,129,4,5,4,1,None,None,0,
+E00514,2026-03-08,Model 1.2,Text,Multi-step Task,Reviewer B,134,2,4,2,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E00515,2026-02-06,Model 1.1,Text,Classification,Reviewer C,66,5,5,4,1,None,None,0,
+E00516,2026-02-21,Model 1.0,Text,Summarization,Reviewer B,71,4,5,5,1,None,None,0,
+E00517,2026-02-13,Model 1.0,Text,Multi-step Task,Reviewer B,163,5,5,5,1,None,None,0,
+E00518,2026-02-22,Model 1.1,Audio,Summarization,Reviewer C,226,5,4,5,1,None,None,0,
+E00519,2026-02-18,Model 1.1,Workflow,Summarization,Reviewer C,223,5,4,4,1,None,None,0,
+E00520,2026-03-09,Model 1.2,Text,Classification,Reviewer C,66,5,5,5,1,None,None,0,
+E00521,2026-03-18,Model 1.0,Text,Instruction Following,Reviewer C,114,4,5,5,1,None,None,0,
+E00522,2026-02-08,Model 1.0,Audio,Multi-step Task,Reviewer B,133,4,4,5,1,None,None,0,
+E00523,2026-03-22,Model 1.1,Image,Summarization,Reviewer A,204,5,3,4,1,None,None,0,
+E00524,2026-03-27,Model 1.1,Text,Classification,Reviewer C,81,5,5,4,1,None,None,0,
+E00525,2026-02-02,Model 1.0,Workflow,Classification,Reviewer C,291,2,4,2,0,Incomplete Answer,Medium,0,Incomplete Answer identified during rubric review.
+E00526,2026-03-14,Model 1.1,Workflow,Classification,Reviewer C,327,3,4,1,0,Instruction Non-Compliance,Medium,0,Instruction Non-Compliance identified during rubric review.
+E00527,2026-03-24,Model 1.1,Text,Instruction Following,Reviewer C,81,2,3,3,0,Logic Error,Medium,0,Logic Error identified during rubric review.
+E00528,2026-03-25,Model 1.0,Image,Multi-step Task,Reviewer C,125,5,5,5,1,None,None,0,
+E00529,2026-03-06,Model 1.2,Text,Factual QA,Reviewer A,133,3,3,5,1,None,None,0,
+E00530,2026-02-08,Model 1.1,Audio,Summarization,Reviewer B,216,2,1,3,0,Instruction Non-Compliance,Critical,0,Instruction Non-Compliance identified during rubric review.
+E00531,2026-03-04,Model 1.0,Audio,Multi-step Task,Reviewer C,161,5,4,4,1,None,None,0,
+E00532,2026-03-22,Model 1.2,Image,Classification,Reviewer A,68,4,4,4,1,None,None,0,
+E00533,2026-03-09,Model 1.2,Workflow,Factual QA,Reviewer C,251,5,5,4,1,None,None,0,
+E00534,2026-03-22,Model 1.1,Text,Multi-step Task,Reviewer B,105,5,3,5,1,None,None,0,
+E00535,2026-03-28,Model 1.2,Text,Instruction Following,Reviewer C,145,3,4,5,1,None,None,0,
+E00536,2026-03-10,Model 1.1,Text,Classification,Reviewer B,136,5,5,5,1,None,None,0,
+E00537,2026-03-02,Model 1.0,Image,Summarization,Reviewer B,137,5,4,4,1,None,None,0,
+E00538,2026-03-22,Model 1.2,Image,Instruction Following,Reviewer A,133,3,5,5,1,None,None,0,
+E00539,2026-02-24,Model 1.0,Text,Instruction Following,Reviewer A,120,3,3,3,0,Instruction Non-Compliance,High,0,Instruction Non-Compliance identified during rubric review.
+E00540,2026-02-04,Model 1.1,Workflow,Classification,Reviewer B,241,5,4,5,1,None,None,0,
+E00541,2026-03-01,Model 1.1,Workflow,Multi-step Task,Reviewer B,209,4,4,3,1,None,None,0,
+E00542,2026-03-18,Model 1.2,Text,Summarization,Reviewer B,107,4,5,5,1,None,None,0,
+E00543,2026-02-08,Model 1.2,Text,Instruction Following,Reviewer A,48,5,3,5,1,None,None,0,
+E00544,2026-03-23,Model 1.0,Workflow,Summarization,Reviewer A,222,4,2,2,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E00545,2026-02-05,Model 1.0,Audio,Multi-step Task,Reviewer B,132,5,5,5,1,None,None,0,
+E00546,2026-03-05,Model 1.1,Text,Instruction Following,Reviewer A,161,3,5,5,1,None,None,0,
+E00547,2026-02-15,Model 1.1,Text,Instruction Following,Reviewer C,105,5,3,4,1,None,None,0,
+E00548,2026-03-25,Model 1.1,Workflow,Summarization,Reviewer A,208,5,3,5,1,None,None,0,
+E00549,2026-02-13,Model 1.1,Image,Classification,Reviewer C,133,2,3,2,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E00550,2026-03-21,Model 1.1,Image,Factual QA,Reviewer B,178,4,5,5,1,None,None,0,
+E00551,2026-02-06,Model 1.0,Workflow,Factual QA,Reviewer A,263,2,1,2,0,Hallucination,Low,1,Hallucination identified during rubric review.
+E00552,2026-02-08,Model 1.2,Text,Multi-step Task,Reviewer B,86,5,5,5,1,None,None,0,
+E00553,2026-03-16,Model 1.1,Text,Instruction Following,Reviewer B,35,5,5,4,1,None,None,0,
+E00554,2026-03-05,Model 1.2,Text,Classification,Reviewer B,145,5,3,3,1,None,None,0,
+E00555,2026-03-20,Model 1.2,Image,Summarization,Reviewer C,223,5,5,5,1,None,None,0,
+E00556,2026-02-10,Model 1.2,Workflow,Instruction Following,Reviewer B,267,4,5,5,1,None,None,0,
+E00557,2026-03-13,Model 1.2,Workflow,Multi-step Task,Reviewer C,267,5,5,3,1,None,None,0,
+E00558,2026-03-01,Model 1.2,Workflow,Multi-step Task,Reviewer C,191,5,4,5,1,None,None,0,
+E00559,2026-03-15,Model 1.1,Workflow,Multi-step Task,Reviewer A,163,5,4,5,1,None,None,0,
+E00560,2026-03-16,Model 1.2,Audio,Classification,Reviewer C,89,3,4,4,1,None,None,0,
+E00561,2026-02-22,Model 1.1,Audio,Multi-step Task,Reviewer B,156,2,2,4,0,Instruction Non-Compliance,High,0,Instruction Non-Compliance identified during rubric review.
+E00562,2026-03-07,Model 1.1,Workflow,Factual QA,Reviewer C,232,5,4,5,1,None,None,0,
+E00563,2026-03-15,Model 1.1,Text,Summarization,Reviewer C,134,5,5,4,1,None,None,0,
+E00564,2026-03-14,Model 1.1,Workflow,Classification,Reviewer A,260,5,5,4,1,None,None,0,
+E00565,2026-02-12,Model 1.0,Text,Multi-step Task,Reviewer B,52,1,1,2,0,Hallucination,High,1,Hallucination identified during rubric review.
+E00566,2026-03-22,Model 1.0,Workflow,Instruction Following,Reviewer B,263,3,2,4,0,Instruction Non-Compliance,High,0,Instruction Non-Compliance identified during rubric review.
+E00567,2026-02-22,Model 1.0,Image,Classification,Reviewer C,138,2,3,4,0,Logic Error,High,0,Logic Error identified during rubric review.
+E00568,2026-03-08,Model 1.0,Text,Classification,Reviewer A,101,4,5,4,1,None,None,0,
+E00569,2026-02-03,Model 1.1,Image,Multi-step Task,Reviewer A,138,5,5,5,1,None,None,0,
+E00570,2026-02-22,Model 1.2,Workflow,Instruction Following,Reviewer A,257,2,1,4,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E00571,2026-02-02,Model 1.2,Workflow,Summarization,Reviewer A,223,1,2,2,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E00572,2026-03-07,Model 1.2,Image,Classification,Reviewer C,180,1,1,3,0,Hallucination,Critical,1,Hallucination identified during rubric review.
+E00573,2026-02-14,Model 1.1,Audio,Instruction Following,Reviewer B,143,1,2,3,0,Instruction Non-Compliance,Low,0,Instruction Non-Compliance identified during rubric review.
+E00574,2026-03-05,Model 1.1,Text,Summarization,Reviewer C,35,5,4,3,1,None,None,0,
+E00575,2026-03-20,Model 1.2,Text,Multi-step Task,Reviewer A,67,5,5,5,1,None,None,0,
+E00576,2026-02-25,Model 1.2,Audio,Summarization,Reviewer B,172,3,5,5,1,None,None,0,
+E00577,2026-02-03,Model 1.1,Audio,Instruction Following,Reviewer A,179,4,2,2,0,Incomplete Answer,Low,0,Incomplete Answer identified during rubric review.
+E00578,2026-02-26,Model 1.2,Text,Instruction Following,Reviewer C,100,4,5,5,1,None,None,0,
+E00579,2026-02-06,Model 1.2,Workflow,Summarization,Reviewer B,229,3,2,4,0,Hallucination,High,1,Hallucination identified during rubric review.
+E00580,2026-02-10,Model 1.1,Workflow,Classification,Reviewer C,212,3,2,4,0,Logic Error,Medium,0,Logic Error identified during rubric review.
+E00581,2026-03-19,Model 1.0,Image,Factual QA,Reviewer A,127,2,2,4,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E00582,2026-02-23,Model 1.0,Workflow,Summarization,Reviewer A,249,5,4,4,1,None,None,0,
+E00583,2026-02-12,Model 1.0,Image,Factual QA,Reviewer C,108,4,4,5,1,None,None,0,
+E00584,2026-02-15,Model 1.0,Audio,Multi-step Task,Reviewer B,247,5,4,4,1,None,None,0,
+E00585,2026-03-27,Model 1.2,Audio,Instruction Following,Reviewer B,209,2,3,3,0,Incomplete Answer,High,0,Incomplete Answer identified during rubric review.
+E00586,2026-03-07,Model 1.0,Text,Factual QA,Reviewer B,84,1,2,4,0,Hallucination,Low,1,Hallucination identified during rubric review.
+E00587,2026-03-26,Model 1.0,Image,Classification,Reviewer C,80,4,5,3,1,None,None,0,
+E00588,2026-02-26,Model 1.2,Workflow,Factual QA,Reviewer C,187,4,4,5,1,None,None,0,
+E00589,2026-03-18,Model 1.0,Text,Summarization,Reviewer C,35,4,4,5,1,None,None,0,
+E00590,2026-02-20,Model 1.2,Text,Summarization,Reviewer B,126,2,2,2,0,Incomplete Answer,High,0,Incomplete Answer identified during rubric review.
+E00591,2026-03-23,Model 1.0,Text,Summarization,Reviewer B,121,4,5,5,1,None,None,0,
+E00592,2026-03-06,Model 1.1,Text,Factual QA,Reviewer B,117,3,1,2,0,Instruction Non-Compliance,Low,0,Instruction Non-Compliance identified during rubric review.
+E00593,2026-02-19,Model 1.0,Workflow,Instruction Following,Reviewer B,244,1,1,4,0,Instruction Non-Compliance,Critical,0,Instruction Non-Compliance identified during rubric review.
+E00594,2026-02-26,Model 1.2,Text,Summarization,Reviewer B,81,3,4,4,1,None,None,0,
+E00595,2026-03-09,Model 1.1,Text,Multi-step Task,Reviewer C,93,4,5,5,1,None,None,0,
+E00596,2026-03-07,Model 1.0,Text,Classification,Reviewer C,134,5,4,5,1,None,None,0,
+E00597,2026-03-18,Model 1.0,Workflow,Summarization,Reviewer A,171,5,5,5,1,None,None,0,
+E00598,2026-03-03,Model 1.2,Workflow,Factual QA,Reviewer B,194,5,4,3,1,None,None,0,
+E00599,2026-03-17,Model 1.1,Workflow,Factual QA,Reviewer B,237,3,3,5,1,None,None,0,
+E00600,2026-03-02,Model 1.1,Image,Multi-step Task,Reviewer B,205,5,5,3,1,None,None,0,
+E00601,2026-02-13,Model 1.0,Text,Multi-step Task,Reviewer C,125,2,1,2,0,Instruction Non-Compliance,Low,0,Instruction Non-Compliance identified during rubric review.
+E00602,2026-02-24,Model 1.1,Image,Factual QA,Reviewer C,170,5,5,5,1,None,None,0,
+E00603,2026-03-07,Model 1.1,Audio,Summarization,Reviewer A,133,5,5,5,1,None,None,0,
+E00604,2026-02-28,Model 1.1,Text,Instruction Following,Reviewer B,198,5,5,5,1,None,None,0,
+E00605,2026-03-20,Model 1.1,Text,Instruction Following,Reviewer C,143,4,3,5,1,None,None,0,
+E00606,2026-02-26,Model 1.0,Text,Multi-step Task,Reviewer B,141,4,4,5,1,None,None,0,
+E00607,2026-02-05,Model 1.2,Text,Summarization,Reviewer A,160,5,5,5,1,None,None,0,
+E00608,2026-03-25,Model 1.2,Audio,Summarization,Reviewer C,185,5,5,4,1,None,None,0,
+E00609,2026-03-08,Model 1.1,Workflow,Multi-step Task,Reviewer B,199,5,5,4,1,None,None,0,
+E00610,2026-02-19,Model 1.0,Text,Multi-step Task,Reviewer A,88,4,5,5,1,None,None,0,
+E00611,2026-03-10,Model 1.2,Text,Classification,Reviewer A,142,5,5,5,1,None,None,0,
+E00612,2026-03-25,Model 1.1,Workflow,Multi-step Task,Reviewer C,239,4,4,5,1,None,None,0,
+E00613,2026-02-07,Model 1.1,Image,Multi-step Task,Reviewer C,166,5,5,5,1,None,None,0,
+E00614,2026-03-12,Model 1.2,Audio,Summarization,Reviewer A,164,4,3,3,1,None,None,0,
+E00615,2026-03-01,Model 1.2,Text,Factual QA,Reviewer C,137,4,5,5,1,None,None,0,
+E00616,2026-02-07,Model 1.2,Audio,Instruction Following,Reviewer B,196,5,5,5,1,None,None,0,
+E00617,2026-02-06,Model 1.2,Image,Multi-step Task,Reviewer C,128,4,4,5,1,None,None,0,
+E00618,2026-02-20,Model 1.1,Image,Classification,Reviewer B,117,4,4,5,1,None,None,0,
+E00619,2026-02-11,Model 1.2,Audio,Summarization,Reviewer C,193,5,3,5,1,None,None,0,
+E00620,2026-02-04,Model 1.1,Text,Summarization,Reviewer A,108,4,5,5,1,None,None,0,
+E00621,2026-02-04,Model 1.2,Workflow,Multi-step Task,Reviewer A,242,5,4,4,1,None,None,0,
+E00622,2026-02-23,Model 1.0,Text,Multi-step Task,Reviewer B,109,3,2,2,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E00623,2026-03-20,Model 1.0,Image,Multi-step Task,Reviewer A,159,5,5,5,1,None,None,0,
+E00624,2026-03-15,Model 1.1,Text,Classification,Reviewer C,36,5,5,3,1,None,None,0,
+E00625,2026-02-25,Model 1.0,Text,Multi-step Task,Reviewer A,150,3,5,5,1,None,None,0,
+E00626,2026-03-19,Model 1.2,Workflow,Multi-step Task,Reviewer B,172,1,3,2,0,Instruction Non-Compliance,High,0,Instruction Non-Compliance identified during rubric review.
+E00627,2026-02-14,Model 1.2,Audio,Instruction Following,Reviewer B,192,5,5,4,1,None,None,0,
+E00628,2026-02-04,Model 1.1,Image,Instruction Following,Reviewer C,151,3,2,4,0,Instruction Non-Compliance,Low,0,Instruction Non-Compliance identified during rubric review.
+E00629,2026-03-19,Model 1.2,Text,Instruction Following,Reviewer A,141,2,4,4,0,Formatting Error,Medium,0,Formatting Error identified during rubric review.
+E00630,2026-03-02,Model 1.0,Audio,Classification,Reviewer A,138,3,2,3,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E00631,2026-02-22,Model 1.0,Text,Classification,Reviewer A,177,3,1,2,0,Hallucination,Low,1,Hallucination identified during rubric review.
+E00632,2026-02-09,Model 1.1,Audio,Factual QA,Reviewer A,154,2,2,3,0,Logic Error,Medium,0,Logic Error identified during rubric review.
+E00633,2026-03-21,Model 1.0,Audio,Multi-step Task,Reviewer B,116,2,3,2,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E00634,2026-02-14,Model 1.0,Text,Summarization,Reviewer B,94,3,3,2,0,Instruction Non-Compliance,Medium,0,Instruction Non-Compliance identified during rubric review.
+E00635,2026-02-17,Model 1.0,Image,Instruction Following,Reviewer B,147,4,5,4,1,None,None,0,
+E00636,2026-02-13,Model 1.0,Text,Instruction Following,Reviewer A,66,3,4,5,1,None,None,0,
+E00637,2026-02-14,Model 1.0,Image,Summarization,Reviewer C,235,3,2,4,0,Incomplete Answer,Medium,0,Incomplete Answer identified during rubric review.
+E00638,2026-02-14,Model 1.0,Image,Summarization,Reviewer B,253,4,4,4,1,None,None,0,
+E00639,2026-02-03,Model 1.1,Text,Factual QA,Reviewer C,85,5,4,5,1,None,None,0,
+E00640,2026-02-02,Model 1.0,Image,Factual QA,Reviewer A,123,4,3,5,1,None,None,0,
+E00641,2026-02-07,Model 1.2,Image,Factual QA,Reviewer A,136,2,2,1,0,Incomplete Answer,Critical,0,Incomplete Answer identified during rubric review.
+E00642,2026-02-22,Model 1.2,Text,Summarization,Reviewer A,99,5,5,5,1,None,None,0,
+E00643,2026-03-01,Model 1.0,Text,Factual QA,Reviewer B,71,4,4,4,1,None,None,0,
+E00644,2026-02-21,Model 1.0,Workflow,Instruction Following,Reviewer B,242,3,1,3,0,Hallucination,Critical,1,Hallucination identified during rubric review.
+E00645,2026-03-10,Model 1.2,Workflow,Instruction Following,Reviewer B,187,4,5,5,1,None,None,0,
+E00646,2026-03-09,Model 1.0,Text,Multi-step Task,Reviewer B,117,5,4,4,1,None,None,0,
+E00647,2026-03-18,Model 1.1,Workflow,Factual QA,Reviewer A,253,1,3,4,0,Logic Error,Critical,0,Logic Error identified during rubric review.
+E00648,2026-02-08,Model 1.2,Text,Instruction Following,Reviewer A,104,4,5,4,1,None,None,0,
+E00649,2026-03-13,Model 1.1,Workflow,Instruction Following,Reviewer C,229,2,1,2,0,Instruction Non-Compliance,High,0,Instruction Non-Compliance identified during rubric review.
+E00650,2026-02-23,Model 1.1,Workflow,Factual QA,Reviewer A,260,3,1,3,0,Formatting Error,Low,0,Formatting Error identified during rubric review.
+E00651,2026-02-19,Model 1.1,Image,Multi-step Task,Reviewer C,159,5,5,4,1,None,None,0,
+E00652,2026-03-05,Model 1.1,Text,Factual QA,Reviewer A,197,5,5,5,1,None,None,0,
+E00653,2026-03-26,Model 1.0,Text,Multi-step Task,Reviewer A,116,4,4,5,1,None,None,0,
+E00654,2026-02-04,Model 1.1,Audio,Classification,Reviewer C,129,1,3,2,0,Formatting Error,Critical,0,Formatting Error identified during rubric review.
+E00655,2026-03-23,Model 1.0,Image,Instruction Following,Reviewer B,190,2,3,3,0,Incomplete Answer,Medium,0,Incomplete Answer identified during rubric review.
+E00656,2026-03-10,Model 1.0,Workflow,Instruction Following,Reviewer B,245,2,3,3,0,Instruction Non-Compliance,High,0,Instruction Non-Compliance identified during rubric review.
+E00657,2026-03-24,Model 1.2,Text,Summarization,Reviewer A,37,1,2,3,0,Logic Error,Critical,0,Logic Error identified during rubric review.
+E00658,2026-02-20,Model 1.1,Image,Multi-step Task,Reviewer B,138,5,5,5,1,None,None,0,
+E00659,2026-03-14,Model 1.0,Audio,Classification,Reviewer A,144,1,2,2,0,Logic Error,High,0,Logic Error identified during rubric review.
+E00660,2026-02-16,Model 1.2,Audio,Instruction Following,Reviewer B,178,1,3,4,0,Incomplete Answer,Critical,0,Incomplete Answer identified during rubric review.
+E00661,2026-02-04,Model 1.1,Audio,Factual QA,Reviewer C,150,3,2,3,0,Incomplete Answer,High,0,Incomplete Answer identified during rubric review.
+E00662,2026-03-23,Model 1.2,Workflow,Factual QA,Reviewer A,305,5,5,5,1,None,None,0,
+E00663,2026-03-12,Model 1.1,Image,Multi-step Task,Reviewer A,132,5,5,5,1,None,None,0,
+E00664,2026-02-05,Model 1.0,Text,Factual QA,Reviewer A,43,5,5,3,1,None,None,0,
+E00665,2026-03-24,Model 1.0,Audio,Multi-step Task,Reviewer B,196,3,4,5,1,None,None,0,
+E00666,2026-02-20,Model 1.0,Image,Classification,Reviewer B,248,3,2,3,0,Incomplete Answer,Medium,0,Incomplete Answer identified during rubric review.
+E00667,2026-02-26,Model 1.1,Audio,Factual QA,Reviewer B,231,4,4,5,1,None,None,0,
+E00668,2026-03-25,Model 1.2,Workflow,Factual QA,Reviewer B,241,5,4,5,1,None,None,0,
+E00669,2026-02-26,Model 1.0,Workflow,Classification,Reviewer A,229,5,5,5,1,None,None,0,
+E00670,2026-03-25,Model 1.1,Audio,Summarization,Reviewer A,178,2,2,3,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E00671,2026-03-13,Model 1.1,Text,Factual QA,Reviewer C,76,4,4,1,0,Logic Error,Low,0,Logic Error identified during rubric review.
+E00672,2026-03-07,Model 1.1,Text,Multi-step Task,Reviewer B,54,3,4,3,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E00673,2026-03-23,Model 1.0,Text,Factual QA,Reviewer C,56,5,4,5,1,None,None,0,
+E00674,2026-02-16,Model 1.1,Workflow,Factual QA,Reviewer A,226,5,4,5,1,None,None,0,
+E00675,2026-02-09,Model 1.2,Text,Factual QA,Reviewer B,99,5,4,3,1,None,None,0,
+E00676,2026-02-11,Model 1.0,Text,Summarization,Reviewer C,71,5,3,5,1,None,None,0,
+E00677,2026-03-21,Model 1.1,Text,Instruction Following,Reviewer B,83,5,5,5,1,None,None,0,
+E00678,2026-03-10,Model 1.2,Workflow,Instruction Following,Reviewer C,206,5,4,5,1,None,None,0,
+E00679,2026-02-11,Model 1.1,Image,Classification,Reviewer C,194,5,4,5,1,None,None,0,
+E00680,2026-03-27,Model 1.2,Image,Classification,Reviewer A,167,2,3,4,0,Instruction Non-Compliance,High,0,Instruction Non-Compliance identified during rubric review.
+E00681,2026-03-07,Model 1.0,Audio,Factual QA,Reviewer B,216,4,4,4,1,None,None,0,
+E00682,2026-02-17,Model 1.0,Image,Instruction Following,Reviewer A,85,5,5,4,1,None,None,0,
+E00683,2026-02-14,Model 1.1,Text,Classification,Reviewer C,167,2,2,3,0,Incomplete Answer,Medium,0,Incomplete Answer identified during rubric review.
+E00684,2026-03-28,Model 1.1,Text,Factual QA,Reviewer A,35,3,1,2,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E00685,2026-02-04,Model 1.0,Image,Summarization,Reviewer A,96,4,4,5,1,None,None,0,
+E00686,2026-03-23,Model 1.1,Audio,Factual QA,Reviewer C,185,4,4,5,1,None,None,0,
+E00687,2026-02-24,Model 1.1,Audio,Summarization,Reviewer C,167,5,5,4,1,None,None,0,
+E00688,2026-02-19,Model 1.2,Text,Instruction Following,Reviewer C,101,3,3,2,0,Instruction Non-Compliance,Medium,0,Instruction Non-Compliance identified during rubric review.
+E00689,2026-02-27,Model 1.1,Audio,Instruction Following,Reviewer B,162,5,4,5,1,None,None,0,
+E00690,2026-03-28,Model 1.1,Text,Instruction Following,Reviewer C,108,4,4,5,1,None,None,0,
+E00691,2026-02-24,Model 1.2,Text,Factual QA,Reviewer B,184,4,4,4,1,None,None,0,
+E00692,2026-02-19,Model 1.2,Text,Summarization,Reviewer A,109,4,3,5,1,None,None,0,
+E00693,2026-02-13,Model 1.2,Image,Multi-step Task,Reviewer A,66,4,5,5,1,None,None,0,
+E00694,2026-03-03,Model 1.2,Image,Instruction Following,Reviewer A,114,5,4,4,1,None,None,0,
+E00695,2026-02-05,Model 1.0,Text,Instruction Following,Reviewer A,119,5,5,4,1,None,None,0,
+E00696,2026-03-18,Model 1.0,Text,Multi-step Task,Reviewer A,209,4,5,5,1,None,None,0,
+E00697,2026-03-18,Model 1.0,Audio,Multi-step Task,Reviewer C,215,4,5,5,1,None,None,0,
+E00698,2026-02-12,Model 1.2,Image,Instruction Following,Reviewer C,153,4,5,5,1,None,None,0,
+E00699,2026-02-04,Model 1.0,Workflow,Instruction Following,Reviewer C,165,5,4,5,1,None,None,0,
+E00700,2026-02-12,Model 1.0,Text,Instruction Following,Reviewer A,126,5,4,5,1,None,None,0,
+E00701,2026-02-05,Model 1.1,Audio,Summarization,Reviewer B,122,3,1,3,0,Instruction Non-Compliance,Medium,0,Instruction Non-Compliance identified during rubric review.
+E00702,2026-02-13,Model 1.1,Text,Instruction Following,Reviewer C,83,5,5,3,1,None,None,0,
+E00703,2026-02-07,Model 1.0,Text,Classification,Reviewer B,150,5,3,5,1,None,None,0,
+E00704,2026-03-21,Model 1.2,Text,Factual QA,Reviewer B,49,3,4,5,1,None,None,0,
+E00705,2026-02-21,Model 1.1,Text,Instruction Following,Reviewer B,80,4,2,4,0,Hallucination,High,1,Hallucination identified during rubric review.
+E00706,2026-02-10,Model 1.0,Text,Multi-step Task,Reviewer C,53,4,5,4,1,None,None,0,
+E00707,2026-02-16,Model 1.1,Text,Classification,Reviewer B,120,4,5,5,1,None,None,0,
+E00708,2026-02-01,Model 1.0,Audio,Classification,Reviewer B,230,2,2,2,0,Hallucination,Low,1,Hallucination identified during rubric review.
+E00709,2026-02-18,Model 1.0,Text,Summarization,Reviewer A,89,4,3,5,1,None,None,0,
+E00710,2026-03-27,Model 1.0,Image,Factual QA,Reviewer A,111,3,3,5,1,None,None,0,
+E00711,2026-03-27,Model 1.1,Text,Summarization,Reviewer B,118,5,5,3,1,None,None,0,
+E00712,2026-02-09,Model 1.1,Workflow,Multi-step Task,Reviewer A,266,3,4,5,1,None,None,0,
+E00713,2026-02-15,Model 1.1,Workflow,Instruction Following,Reviewer B,220,5,5,4,1,None,None,0,
+E00714,2026-03-20,Model 1.1,Text,Instruction Following,Reviewer B,110,5,5,5,1,None,None,0,
+E00715,2026-02-08,Model 1.2,Text,Factual QA,Reviewer B,67,3,3,2,0,Incomplete Answer,Medium,0,Incomplete Answer identified during rubric review.
+E00716,2026-02-08,Model 1.1,Audio,Multi-step Task,Reviewer C,171,2,1,4,0,Hallucination,Low,1,Hallucination identified during rubric review.
+E00717,2026-02-17,Model 1.1,Workflow,Multi-step Task,Reviewer A,226,5,4,5,1,None,None,0,
+E00718,2026-03-23,Model 1.0,Audio,Summarization,Reviewer A,188,5,4,5,1,None,None,0,
+E00719,2026-03-19,Model 1.2,Text,Instruction Following,Reviewer B,116,3,4,3,0,Hallucination,Low,1,Hallucination identified during rubric review.
+E00720,2026-02-16,Model 1.0,Workflow,Summarization,Reviewer A,218,3,4,3,0,Logic Error,Critical,0,Logic Error identified during rubric review.
+E00721,2026-03-10,Model 1.2,Workflow,Classification,Reviewer B,209,5,5,5,1,None,None,0,
+E00722,2026-03-27,Model 1.2,Audio,Classification,Reviewer A,123,5,5,4,1,None,None,0,
+E00723,2026-02-27,Model 1.2,Image,Multi-step Task,Reviewer B,119,4,4,4,1,None,None,0,
+E00724,2026-03-16,Model 1.2,Text,Multi-step Task,Reviewer A,122,3,2,1,0,Incomplete Answer,Medium,0,Incomplete Answer identified during rubric review.
+E00725,2026-02-08,Model 1.2,Text,Instruction Following,Reviewer C,122,5,5,5,1,None,None,0,
+E00726,2026-02-19,Model 1.1,Workflow,Summarization,Reviewer A,249,5,5,5,1,None,None,0,
+E00727,2026-03-05,Model 1.0,Audio,Multi-step Task,Reviewer B,192,3,4,5,1,None,None,0,
+E00728,2026-02-05,Model 1.2,Workflow,Classification,Reviewer B,221,5,5,5,1,None,None,0,
+E00729,2026-03-09,Model 1.0,Workflow,Factual QA,Reviewer A,205,5,5,5,1,None,None,0,
+E00730,2026-03-14,Model 1.2,Workflow,Multi-step Task,Reviewer A,213,5,5,4,1,None,None,0,
+E00731,2026-02-20,Model 1.0,Workflow,Classification,Reviewer A,226,4,5,5,1,None,None,0,
+E00732,2026-02-11,Model 1.1,Text,Classification,Reviewer B,55,5,5,3,1,None,None,0,
+E00733,2026-03-17,Model 1.1,Workflow,Instruction Following,Reviewer C,204,3,3,3,0,Instruction Non-Compliance,Medium,0,Instruction Non-Compliance identified during rubric review.
+E00734,2026-03-03,Model 1.0,Image,Summarization,Reviewer C,184,5,5,5,1,None,None,0,
+E00735,2026-03-12,Model 1.0,Text,Classification,Reviewer C,88,5,4,5,1,None,None,0,
+E00736,2026-03-24,Model 1.2,Audio,Instruction Following,Reviewer C,160,2,2,2,0,Incomplete Answer,Medium,0,Incomplete Answer identified during rubric review.
+E00737,2026-02-17,Model 1.1,Workflow,Summarization,Reviewer C,275,3,5,4,1,None,None,0,
+E00738,2026-03-20,Model 1.2,Text,Multi-step Task,Reviewer B,88,4,5,4,1,None,None,0,
+E00739,2026-02-22,Model 1.0,Image,Factual QA,Reviewer A,145,4,5,5,1,None,None,0,
+E00740,2026-02-05,Model 1.1,Image,Summarization,Reviewer B,140,1,2,2,0,Instruction Non-Compliance,Medium,0,Instruction Non-Compliance identified during rubric review.
+E00741,2026-02-28,Model 1.0,Text,Classification,Reviewer B,167,5,5,3,1,None,None,0,
+E00742,2026-02-10,Model 1.0,Text,Instruction Following,Reviewer C,113,5,4,5,1,None,None,0,
+E00743,2026-03-16,Model 1.1,Text,Factual QA,Reviewer B,99,5,4,5,1,None,None,0,
+E00744,2026-02-07,Model 1.2,Workflow,Classification,Reviewer C,259,4,3,4,1,None,None,0,
+E00745,2026-02-21,Model 1.2,Audio,Multi-step Task,Reviewer A,266,5,5,5,1,None,None,0,
+E00746,2026-02-13,Model 1.1,Text,Factual QA,Reviewer A,145,5,5,5,1,None,None,0,
+E00747,2026-02-11,Model 1.1,Workflow,Factual QA,Reviewer C,216,4,4,5,1,None,None,0,
+E00748,2026-02-22,Model 1.0,Text,Instruction Following,Reviewer A,61,4,5,4,1,None,None,0,
+E00749,2026-03-10,Model 1.1,Audio,Multi-step Task,Reviewer B,121,5,5,5,1,None,None,0,
+E00750,2026-02-05,Model 1.2,Text,Classification,Reviewer B,93,5,5,5,1,None,None,0,
+E00751,2026-02-21,Model 1.1,Workflow,Instruction Following,Reviewer B,267,4,4,5,1,None,None,0,
+E00752,2026-02-14,Model 1.2,Workflow,Factual QA,Reviewer C,202,5,5,4,1,None,None,0,
+E00753,2026-02-27,Model 1.0,Workflow,Summarization,Reviewer C,230,5,5,5,1,None,None,0,
+E00754,2026-02-05,Model 1.0,Audio,Multi-step Task,Reviewer C,259,5,4,5,1,None,None,0,
+E00755,2026-03-19,Model 1.2,Workflow,Summarization,Reviewer C,236,5,5,4,1,None,None,0,
+E00756,2026-03-01,Model 1.1,Text,Classification,Reviewer A,156,5,5,3,1,None,None,0,
+E00757,2026-03-13,Model 1.1,Audio,Classification,Reviewer A,162,4,5,5,1,None,None,0,
+E00758,2026-03-25,Model 1.2,Audio,Multi-step Task,Reviewer C,120,5,5,4,1,None,None,0,
+E00759,2026-02-15,Model 1.2,Text,Classification,Reviewer C,71,5,4,5,1,None,None,0,
+E00760,2026-03-24,Model 1.2,Workflow,Multi-step Task,Reviewer A,311,5,5,5,1,None,None,0,
+E00761,2026-02-07,Model 1.2,Audio,Summarization,Reviewer C,123,5,4,4,1,None,None,0,
+E00762,2026-02-26,Model 1.0,Text,Classification,Reviewer A,52,5,5,5,1,None,None,0,
+E00763,2026-02-10,Model 1.1,Audio,Classification,Reviewer A,218,2,4,3,0,Instruction Non-Compliance,Medium,0,Instruction Non-Compliance identified during rubric review.
+E00764,2026-02-14,Model 1.1,Workflow,Summarization,Reviewer A,229,4,1,2,0,Incomplete Answer,Medium,0,Incomplete Answer identified during rubric review.
+E00765,2026-02-01,Model 1.2,Text,Factual QA,Reviewer A,77,5,5,4,1,None,None,0,
+E00766,2026-03-24,Model 1.2,Text,Multi-step Task,Reviewer C,46,1,1,2,0,Logic Error,Medium,0,Logic Error identified during rubric review.
+E00767,2026-03-27,Model 1.1,Text,Factual QA,Reviewer B,122,2,1,2,0,Logic Error,Medium,0,Logic Error identified during rubric review.
+E00768,2026-03-18,Model 1.1,Text,Summarization,Reviewer B,146,4,4,5,1,None,None,0,
+E00769,2026-03-19,Model 1.2,Image,Multi-step Task,Reviewer B,129,1,2,3,0,Instruction Non-Compliance,Medium,0,Instruction Non-Compliance identified during rubric review.
+E00770,2026-02-10,Model 1.2,Audio,Factual QA,Reviewer B,191,3,3,1,0,Instruction Non-Compliance,High,0,Instruction Non-Compliance identified during rubric review.
+E00771,2026-02-03,Model 1.0,Text,Summarization,Reviewer C,150,1,3,4,0,Formatting Error,High,0,Formatting Error identified during rubric review.
+E00772,2026-02-07,Model 1.2,Text,Multi-step Task,Reviewer A,98,5,4,4,1,None,None,0,
+E00773,2026-02-01,Model 1.1,Workflow,Multi-step Task,Reviewer B,268,5,4,5,1,None,None,0,
+E00774,2026-02-01,Model 1.2,Workflow,Instruction Following,Reviewer C,233,5,4,5,1,None,None,0,
+E00775,2026-03-12,Model 1.2,Audio,Instruction Following,Reviewer C,259,5,4,4,1,None,None,0,
+E00776,2026-02-07,Model 1.1,Audio,Instruction Following,Reviewer A,140,5,4,5,1,None,None,0,
+E00777,2026-03-02,Model 1.1,Audio,Factual QA,Reviewer A,115,4,2,3,0,Instruction Non-Compliance,Low,0,Instruction Non-Compliance identified during rubric review.
+E00778,2026-02-22,Model 1.1,Text,Instruction Following,Reviewer A,48,4,4,4,1,None,None,0,
+E00779,2026-03-25,Model 1.0,Workflow,Summarization,Reviewer C,259,5,5,4,1,None,None,0,
+E00780,2026-02-23,Model 1.2,Text,Multi-step Task,Reviewer B,73,5,5,5,1,None,None,0,
+E00781,2026-03-08,Model 1.2,Audio,Multi-step Task,Reviewer C,240,5,5,4,1,None,None,0,
+E00782,2026-02-20,Model 1.1,Image,Classification,Reviewer C,152,5,3,5,1,None,None,0,
+E00783,2026-02-13,Model 1.2,Audio,Factual QA,Reviewer B,109,5,3,4,1,None,None,0,
+E00784,2026-03-03,Model 1.1,Audio,Summarization,Reviewer B,222,4,4,4,1,None,None,0,
+E00785,2026-02-22,Model 1.0,Workflow,Factual QA,Reviewer A,271,4,3,2,0,Incomplete Answer,Medium,0,Incomplete Answer identified during rubric review.
+E00786,2026-03-09,Model 1.0,Workflow,Summarization,Reviewer B,283,4,5,5,1,None,None,0,
+E00787,2026-02-05,Model 1.0,Image,Factual QA,Reviewer A,138,4,5,5,1,None,None,0,
+E00788,2026-03-14,Model 1.1,Audio,Instruction Following,Reviewer C,199,3,5,5,1,None,None,0,
+E00789,2026-02-17,Model 1.2,Text,Multi-step Task,Reviewer B,113,4,4,5,1,None,None,0,
+E00790,2026-03-02,Model 1.2,Workflow,Classification,Reviewer C,195,4,2,2,0,Hallucination,Low,1,Hallucination identified during rubric review.
+E00791,2026-02-20,Model 1.2,Image,Classification,Reviewer C,124,5,4,5,1,None,None,0,
+E00792,2026-03-27,Model 1.0,Text,Summarization,Reviewer C,75,5,5,4,1,None,None,0,
+E00793,2026-03-19,Model 1.0,Audio,Multi-step Task,Reviewer A,153,4,5,4,1,None,None,0,
+E00794,2026-03-01,Model 1.0,Text,Instruction Following,Reviewer C,129,2,2,4,0,Incomplete Answer,Medium,0,Incomplete Answer identified during rubric review.
+E00795,2026-02-04,Model 1.1,Workflow,Summarization,Reviewer C,160,3,3,3,0,Formatting Error,Medium,0,Formatting Error identified during rubric review.
+E00796,2026-02-03,Model 1.2,Image,Factual QA,Reviewer C,118,5,5,5,1,None,None,0,
+E00797,2026-03-09,Model 1.0,Image,Instruction Following,Reviewer A,156,5,5,5,1,None,None,0,
+E00798,2026-02-06,Model 1.2,Workflow,Summarization,Reviewer B,260,4,4,5,1,None,None,0,
+E00799,2026-03-17,Model 1.0,Text,Classification,Reviewer A,125,3,2,3,0,Hallucination,Critical,1,Hallucination identified during rubric review.
+E00800,2026-03-23,Model 1.1,Image,Classification,Reviewer C,207,5,5,5,1,None,None,0,
+E00801,2026-03-12,Model 1.0,Text,Summarization,Reviewer C,172,5,5,5,1,None,None,0,
+E00802,2026-03-23,Model 1.2,Text,Summarization,Reviewer A,111,4,5,5,1,None,None,0,
+E00803,2026-02-09,Model 1.0,Text,Multi-step Task,Reviewer A,113,5,5,5,1,None,None,0,
+E00804,2026-02-08,Model 1.2,Text,Multi-step Task,Reviewer A,98,5,5,5,1,None,None,0,
+E00805,2026-02-16,Model 1.2,Image,Factual QA,Reviewer C,183,5,3,5,1,None,None,0,
+E00806,2026-03-11,Model 1.2,Audio,Multi-step Task,Reviewer A,188,4,4,5,1,None,None,0,
+E00807,2026-03-20,Model 1.0,Workflow,Classification,Reviewer C,233,4,3,2,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E00808,2026-02-11,Model 1.2,Audio,Classification,Reviewer A,239,5,4,5,1,None,None,0,
+E00809,2026-03-15,Model 1.1,Audio,Multi-step Task,Reviewer A,153,5,5,4,1,None,None,0,
+E00810,2026-03-28,Model 1.2,Workflow,Summarization,Reviewer B,264,5,5,5,1,None,None,0,
+E00811,2026-02-23,Model 1.0,Text,Instruction Following,Reviewer B,134,5,4,5,1,None,None,0,
+E00812,2026-03-25,Model 1.0,Text,Multi-step Task,Reviewer B,91,2,2,4,0,Instruction Non-Compliance,High,0,Instruction Non-Compliance identified during rubric review.
+E00813,2026-02-03,Model 1.1,Audio,Classification,Reviewer A,183,5,5,5,1,None,None,0,
+E00814,2026-03-22,Model 1.0,Text,Multi-step Task,Reviewer B,101,2,2,2,0,Incomplete Answer,High,0,Incomplete Answer identified during rubric review.
+E00815,2026-03-18,Model 1.1,Text,Classification,Reviewer A,143,3,5,5,1,None,None,0,
+E00816,2026-02-12,Model 1.1,Audio,Summarization,Reviewer B,175,5,5,5,1,None,None,0,
+E00817,2026-02-22,Model 1.1,Workflow,Instruction Following,Reviewer A,201,2,1,4,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E00818,2026-03-07,Model 1.2,Workflow,Classification,Reviewer A,286,4,4,5,1,None,None,0,
+E00819,2026-03-14,Model 1.1,Workflow,Classification,Reviewer A,177,5,5,5,1,None,None,0,
+E00820,2026-03-26,Model 1.2,Workflow,Summarization,Reviewer B,187,5,4,4,1,None,None,0,
+E00821,2026-03-19,Model 1.1,Image,Factual QA,Reviewer A,133,5,5,5,1,None,None,0,
+E00822,2026-02-24,Model 1.1,Image,Instruction Following,Reviewer C,134,4,3,3,0,Formatting Error,Medium,0,Formatting Error identified during rubric review.
+E00823,2026-03-16,Model 1.0,Image,Factual QA,Reviewer A,178,3,2,4,0,Instruction Non-Compliance,High,0,Instruction Non-Compliance identified during rubric review.
+E00824,2026-03-15,Model 1.1,Workflow,Factual QA,Reviewer A,260,1,2,1,0,Instruction Non-Compliance,Medium,0,Instruction Non-Compliance identified during rubric review.
+E00825,2026-02-15,Model 1.2,Text,Factual QA,Reviewer B,114,5,4,3,1,None,None,0,
+E00826,2026-02-09,Model 1.2,Text,Classification,Reviewer A,86,5,5,3,1,None,None,0,
+E00827,2026-03-18,Model 1.0,Workflow,Factual QA,Reviewer B,195,2,1,4,0,Incomplete Answer,High,0,Incomplete Answer identified during rubric review.
+E00828,2026-02-03,Model 1.2,Text,Instruction Following,Reviewer A,148,2,2,3,0,Instruction Non-Compliance,Medium,0,Instruction Non-Compliance identified during rubric review.
+E00829,2026-02-13,Model 1.1,Text,Classification,Reviewer B,136,3,4,1,0,Incomplete Answer,High,0,Incomplete Answer identified during rubric review.
+E00830,2026-02-28,Model 1.2,Audio,Instruction Following,Reviewer B,172,2,2,3,0,Instruction Non-Compliance,High,0,Instruction Non-Compliance identified during rubric review.
+E00831,2026-03-04,Model 1.2,Audio,Classification,Reviewer C,182,4,5,4,1,None,None,0,
+E00832,2026-03-06,Model 1.1,Workflow,Instruction Following,Reviewer B,280,5,4,4,1,None,None,0,
+E00833,2026-03-16,Model 1.1,Text,Multi-step Task,Reviewer C,98,2,2,2,0,Instruction Non-Compliance,Low,0,Instruction Non-Compliance identified during rubric review.
+E00834,2026-03-09,Model 1.1,Text,Classification,Reviewer A,117,3,3,2,0,Logic Error,Low,0,Logic Error identified during rubric review.
+E00835,2026-02-21,Model 1.2,Image,Classification,Reviewer A,115,1,1,2,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E00836,2026-03-13,Model 1.2,Image,Instruction Following,Reviewer C,123,4,5,5,1,None,None,0,
+E00837,2026-02-20,Model 1.1,Audio,Instruction Following,Reviewer B,197,1,2,3,0,Formatting Error,Medium,0,Formatting Error identified during rubric review.
+E00838,2026-03-04,Model 1.1,Text,Classification,Reviewer B,116,5,5,5,1,None,None,0,
+E00839,2026-02-08,Model 1.2,Image,Classification,Reviewer A,93,5,5,4,1,None,None,0,
+E00840,2026-03-15,Model 1.0,Workflow,Summarization,Reviewer C,273,5,4,4,1,None,None,0,
+E00841,2026-03-03,Model 1.0,Image,Factual QA,Reviewer C,120,3,4,2,0,Instruction Non-Compliance,Medium,0,Instruction Non-Compliance identified during rubric review.
+E00842,2026-02-24,Model 1.1,Text,Summarization,Reviewer A,78,4,5,5,1,None,None,0,
+E00843,2026-02-14,Model 1.1,Text,Classification,Reviewer B,94,5,5,4,1,None,None,0,
+E00844,2026-03-05,Model 1.1,Text,Multi-step Task,Reviewer B,79,5,5,4,1,None,None,0,
+E00845,2026-02-11,Model 1.0,Workflow,Classification,Reviewer A,257,2,1,3,0,Instruction Non-Compliance,Medium,0,Instruction Non-Compliance identified during rubric review.
+E00846,2026-02-25,Model 1.0,Audio,Classification,Reviewer B,164,1,4,4,0,Hallucination,Critical,1,Hallucination identified during rubric review.
+E00847,2026-03-06,Model 1.0,Image,Instruction Following,Reviewer A,168,4,4,5,1,None,None,0,
+E00848,2026-02-06,Model 1.0,Workflow,Summarization,Reviewer A,203,2,4,2,0,Hallucination,High,1,Hallucination identified during rubric review.
+E00849,2026-03-12,Model 1.1,Audio,Factual QA,Reviewer C,190,5,5,5,1,None,None,0,
+E00850,2026-03-18,Model 1.0,Image,Instruction Following,Reviewer B,135,3,3,4,0,Instruction Non-Compliance,High,0,Instruction Non-Compliance identified during rubric review.
+E00851,2026-03-11,Model 1.0,Workflow,Instruction Following,Reviewer A,165,2,2,3,0,Formatting Error,Medium,0,Formatting Error identified during rubric review.
+E00852,2026-03-12,Model 1.1,Text,Summarization,Reviewer A,119,3,2,2,0,Instruction Non-Compliance,High,0,Instruction Non-Compliance identified during rubric review.
+E00853,2026-03-16,Model 1.1,Image,Multi-step Task,Reviewer C,151,2,3,2,0,Instruction Non-Compliance,Low,0,Instruction Non-Compliance identified during rubric review.
+E00854,2026-02-14,Model 1.0,Workflow,Factual QA,Reviewer C,209,5,4,5,1,None,None,0,
+E00855,2026-02-06,Model 1.0,Text,Multi-step Task,Reviewer B,88,3,2,3,0,Incomplete Answer,Medium,0,Incomplete Answer identified during rubric review.
+E00856,2026-02-06,Model 1.2,Workflow,Summarization,Reviewer A,213,5,5,4,1,None,None,0,
+E00857,2026-03-07,Model 1.1,Audio,Multi-step Task,Reviewer B,167,5,4,5,1,None,None,0,
+E00858,2026-02-10,Model 1.0,Text,Instruction Following,Reviewer B,154,1,2,2,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E00859,2026-02-26,Model 1.1,Audio,Multi-step Task,Reviewer B,195,2,2,2,0,Instruction Non-Compliance,Medium,0,Instruction Non-Compliance identified during rubric review.
+E00860,2026-03-13,Model 1.0,Text,Classification,Reviewer A,133,3,1,4,0,Formatting Error,High,0,Formatting Error identified during rubric review.
+E00861,2026-03-23,Model 1.2,Audio,Multi-step Task,Reviewer A,320,5,5,4,1,None,None,0,
+E00862,2026-02-09,Model 1.2,Image,Factual QA,Reviewer A,152,5,5,5,1,None,None,0,
+E00863,2026-03-28,Model 1.2,Workflow,Summarization,Reviewer C,264,4,5,5,1,None,None,0,
+E00864,2026-02-18,Model 1.2,Image,Instruction Following,Reviewer A,179,4,4,5,1,None,None,0,
+E00865,2026-02-07,Model 1.0,Workflow,Classification,Reviewer C,249,4,4,5,1,None,None,0,
+E00866,2026-03-10,Model 1.0,Text,Instruction Following,Reviewer C,93,1,2,3,0,Instruction Non-Compliance,Low,0,Instruction Non-Compliance identified during rubric review.
+E00867,2026-03-18,Model 1.2,Workflow,Summarization,Reviewer C,255,5,5,4,1,None,None,0,
+E00868,2026-03-17,Model 1.0,Workflow,Multi-step Task,Reviewer B,215,4,5,5,1,None,None,0,
+E00869,2026-03-22,Model 1.2,Text,Factual QA,Reviewer B,135,4,5,5,1,None,None,0,
+E00870,2026-02-27,Model 1.2,Text,Factual QA,Reviewer A,86,5,5,5,1,None,None,0,
+E00871,2026-03-01,Model 1.2,Text,Classification,Reviewer C,149,5,4,5,1,None,None,0,
+E00872,2026-02-09,Model 1.0,Image,Factual QA,Reviewer C,121,3,4,3,0,Logic Error,Low,0,Logic Error identified during rubric review.
+E00873,2026-02-14,Model 1.1,Text,Classification,Reviewer B,119,4,4,5,1,None,None,0,
+E00874,2026-02-04,Model 1.0,Text,Factual QA,Reviewer C,130,5,4,5,1,None,None,0,
+E00875,2026-02-15,Model 1.0,Audio,Instruction Following,Reviewer A,217,4,3,5,1,None,None,0,
+E00876,2026-02-09,Model 1.2,Workflow,Classification,Reviewer B,213,4,4,3,1,None,None,0,
+E00877,2026-02-23,Model 1.0,Audio,Instruction Following,Reviewer C,201,3,2,3,0,Instruction Non-Compliance,High,0,Instruction Non-Compliance identified during rubric review.
+E00878,2026-02-15,Model 1.1,Workflow,Classification,Reviewer B,218,3,4,5,1,None,None,0,
+E00879,2026-02-11,Model 1.0,Workflow,Classification,Reviewer C,171,2,2,4,0,Formatting Error,Medium,0,Formatting Error identified during rubric review.
+E00880,2026-03-10,Model 1.2,Workflow,Classification,Reviewer B,250,4,4,5,1,None,None,0,
+E00881,2026-02-01,Model 1.2,Text,Factual QA,Reviewer A,104,5,5,5,1,None,None,0,
+E00882,2026-03-18,Model 1.0,Text,Multi-step Task,Reviewer A,64,5,3,5,1,None,None,0,
+E00883,2026-03-17,Model 1.0,Image,Classification,Reviewer C,166,5,4,4,1,None,None,0,
+E00884,2026-03-16,Model 1.0,Audio,Instruction Following,Reviewer B,172,5,4,5,1,None,None,0,
+E00885,2026-03-20,Model 1.0,Text,Summarization,Reviewer C,155,3,2,3,0,Logic Error,Medium,0,Logic Error identified during rubric review.
+E00886,2026-03-04,Model 1.0,Text,Instruction Following,Reviewer C,118,4,1,1,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E00887,2026-03-20,Model 1.2,Workflow,Instruction Following,Reviewer A,187,2,2,1,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E00888,2026-03-11,Model 1.0,Text,Summarization,Reviewer A,78,4,3,5,1,None,None,0,
+E00889,2026-02-21,Model 1.0,Text,Multi-step Task,Reviewer B,91,1,2,3,0,Logic Error,Medium,0,Logic Error identified during rubric review.
+E00890,2026-03-01,Model 1.2,Workflow,Classification,Reviewer C,202,1,2,3,0,Instruction Non-Compliance,Medium,0,Instruction Non-Compliance identified during rubric review.
+E00891,2026-03-26,Model 1.0,Text,Instruction Following,Reviewer C,150,5,4,4,1,None,None,0,
+E00892,2026-03-06,Model 1.2,Audio,Multi-step Task,Reviewer C,157,4,4,5,1,None,None,0,
+E00893,2026-02-27,Model 1.1,Text,Factual QA,Reviewer A,148,5,3,4,1,None,None,0,
+E00894,2026-03-03,Model 1.1,Workflow,Instruction Following,Reviewer A,213,3,2,4,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E00895,2026-03-21,Model 1.1,Workflow,Factual QA,Reviewer C,232,5,4,5,1,None,None,0,
+E00896,2026-02-25,Model 1.0,Image,Multi-step Task,Reviewer C,124,5,5,3,1,None,None,0,
+E00897,2026-02-03,Model 1.0,Text,Summarization,Reviewer C,158,5,4,5,1,None,None,0,
+E00898,2026-02-09,Model 1.0,Text,Multi-step Task,Reviewer C,129,5,5,4,1,None,None,0,
+E00899,2026-03-20,Model 1.0,Text,Multi-step Task,Reviewer C,88,4,5,5,1,None,None,0,
+E00900,2026-03-16,Model 1.0,Text,Multi-step Task,Reviewer A,139,2,3,2,0,Incomplete Answer,Medium,0,Incomplete Answer identified during rubric review.
+E00901,2026-02-18,Model 1.2,Workflow,Multi-step Task,Reviewer B,236,3,2,2,0,Instruction Non-Compliance,High,0,Instruction Non-Compliance identified during rubric review.
+E00902,2026-03-28,Model 1.2,Audio,Factual QA,Reviewer C,208,5,4,5,1,None,None,0,
+E00903,2026-02-09,Model 1.0,Image,Classification,Reviewer B,137,4,5,5,1,None,None,0,
+E00904,2026-03-14,Model 1.2,Workflow,Factual QA,Reviewer C,218,4,4,4,1,None,None,0,
+E00905,2026-02-15,Model 1.1,Audio,Instruction Following,Reviewer B,203,5,5,5,1,None,None,0,
+E00906,2026-03-21,Model 1.0,Image,Factual QA,Reviewer A,167,5,5,5,1,None,None,0,
+E00907,2026-03-18,Model 1.0,Image,Multi-step Task,Reviewer C,124,5,5,4,1,None,None,0,
+E00908,2026-02-18,Model 1.1,Workflow,Classification,Reviewer A,188,4,3,4,1,None,None,0,
+E00909,2026-02-27,Model 1.1,Image,Instruction Following,Reviewer A,193,5,4,5,1,None,None,0,
+E00910,2026-03-12,Model 1.1,Image,Multi-step Task,Reviewer C,135,4,5,4,1,None,None,0,
+E00911,2026-03-01,Model 1.1,Text,Classification,Reviewer A,59,3,4,4,1,None,None,0,
+E00912,2026-02-11,Model 1.1,Workflow,Classification,Reviewer B,248,5,5,4,1,None,None,0,
+E00913,2026-03-16,Model 1.1,Workflow,Summarization,Reviewer C,229,3,1,3,0,Incomplete Answer,High,0,Incomplete Answer identified during rubric review.
+E00914,2026-02-04,Model 1.1,Audio,Classification,Reviewer C,142,2,1,3,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E00915,2026-02-25,Model 1.0,Text,Factual QA,Reviewer B,111,5,5,5,1,None,None,0,
+E00916,2026-02-28,Model 1.0,Text,Multi-step Task,Reviewer A,42,5,4,5,1,None,None,0,
+E00917,2026-02-04,Model 1.1,Text,Instruction Following,Reviewer C,35,5,4,5,1,None,None,0,
+E00918,2026-03-22,Model 1.1,Workflow,Summarization,Reviewer C,263,5,4,5,1,None,None,0,
+E00919,2026-03-26,Model 1.2,Workflow,Factual QA,Reviewer A,243,5,4,5,1,None,None,0,
+E00920,2026-03-15,Model 1.2,Audio,Classification,Reviewer A,233,2,1,2,0,Instruction Non-Compliance,Medium,0,Instruction Non-Compliance identified during rubric review.
+E00921,2026-03-17,Model 1.0,Text,Multi-step Task,Reviewer B,124,5,5,5,1,None,None,0,
+E00922,2026-02-01,Model 1.0,Text,Multi-step Task,Reviewer C,127,4,5,5,1,None,None,0,
+E00923,2026-03-06,Model 1.0,Text,Classification,Reviewer C,88,1,3,2,0,Instruction Non-Compliance,High,0,Instruction Non-Compliance identified during rubric review.
+E00924,2026-03-09,Model 1.2,Text,Multi-step Task,Reviewer B,85,4,2,3,0,Logic Error,Medium,0,Logic Error identified during rubric review.
+E00925,2026-02-16,Model 1.1,Workflow,Multi-step Task,Reviewer C,143,3,3,3,0,Logic Error,High,0,Logic Error identified during rubric review.
+E00926,2026-02-24,Model 1.0,Audio,Multi-step Task,Reviewer A,142,5,4,5,1,None,None,0,
+E00927,2026-03-12,Model 1.2,Workflow,Summarization,Reviewer A,324,5,5,4,1,None,None,0,
+E00928,2026-02-22,Model 1.0,Image,Summarization,Reviewer B,140,1,1,3,0,Instruction Non-Compliance,Low,0,Instruction Non-Compliance identified during rubric review.
+E00929,2026-02-11,Model 1.0,Text,Factual QA,Reviewer A,139,5,5,5,1,None,None,0,
+E00930,2026-02-24,Model 1.1,Workflow,Factual QA,Reviewer A,181,1,2,3,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E00931,2026-03-08,Model 1.1,Audio,Summarization,Reviewer C,265,4,5,5,1,None,None,0,
+E00932,2026-02-11,Model 1.1,Workflow,Instruction Following,Reviewer A,261,4,5,4,1,None,None,0,
+E00933,2026-02-02,Model 1.1,Text,Summarization,Reviewer A,103,5,4,5,1,None,None,0,
+E00934,2026-03-08,Model 1.1,Workflow,Instruction Following,Reviewer A,155,2,2,2,0,Formatting Error,High,0,Formatting Error identified during rubric review.
+E00935,2026-02-01,Model 1.0,Text,Summarization,Reviewer C,109,5,3,4,1,None,None,0,
+E00936,2026-02-04,Model 1.0,Text,Instruction Following,Reviewer B,84,5,4,5,1,None,None,0,
+E00937,2026-02-16,Model 1.2,Image,Classification,Reviewer C,145,4,4,4,1,None,None,0,
+E00938,2026-03-02,Model 1.2,Text,Classification,Reviewer A,81,5,4,4,1,None,None,0,
+E00939,2026-03-17,Model 1.0,Audio,Classification,Reviewer C,186,4,5,4,1,None,None,0,
+E00940,2026-02-20,Model 1.2,Text,Classification,Reviewer B,111,5,5,5,1,None,None,0,
+E00941,2026-03-28,Model 1.0,Workflow,Factual QA,Reviewer B,235,3,2,2,0,Hallucination,High,1,Hallucination identified during rubric review.
+E00942,2026-03-09,Model 1.0,Audio,Factual QA,Reviewer C,208,5,5,4,1,None,None,0,
+E00943,2026-03-02,Model 1.1,Audio,Factual QA,Reviewer B,173,5,5,4,1,None,None,0,
+E00944,2026-03-18,Model 1.0,Workflow,Instruction Following,Reviewer A,214,1,2,1,0,Instruction Non-Compliance,High,0,Instruction Non-Compliance identified during rubric review.
+E00945,2026-03-14,Model 1.0,Text,Instruction Following,Reviewer B,54,5,5,4,1,None,None,0,
+E00946,2026-03-09,Model 1.1,Audio,Multi-step Task,Reviewer C,172,5,5,4,1,None,None,0,
+E00947,2026-03-26,Model 1.0,Audio,Instruction Following,Reviewer C,206,4,4,4,0,Incomplete Answer,Medium,0,Incomplete Answer identified during rubric review.
+E00948,2026-02-02,Model 1.1,Text,Summarization,Reviewer B,88,5,5,5,1,None,None,0,
+E00949,2026-02-08,Model 1.0,Audio,Instruction Following,Reviewer A,178,4,5,5,1,None,None,0,
+E00950,2026-03-24,Model 1.2,Text,Classification,Reviewer B,55,5,5,5,1,None,None,0,
+E00951,2026-02-19,Model 1.2,Workflow,Classification,Reviewer B,240,5,5,4,1,None,None,0,
+E00952,2026-03-01,Model 1.0,Audio,Classification,Reviewer B,231,3,4,5,1,None,None,0,
+E00953,2026-03-13,Model 1.2,Workflow,Instruction Following,Reviewer C,242,4,5,5,1,None,None,0,
+E00954,2026-03-09,Model 1.1,Workflow,Classification,Reviewer C,280,4,4,4,1,None,None,0,
+E00955,2026-03-14,Model 1.0,Workflow,Instruction Following,Reviewer C,244,2,2,3,0,Incomplete Answer,Low,0,Incomplete Answer identified during rubric review.
+E00956,2026-02-15,Model 1.2,Workflow,Summarization,Reviewer B,185,5,3,5,1,None,None,0,
+E00957,2026-03-01,Model 1.0,Text,Classification,Reviewer A,87,3,2,1,0,Logic Error,Critical,0,Logic Error identified during rubric review.
+E00958,2026-02-03,Model 1.1,Text,Classification,Reviewer B,94,5,5,5,1,None,None,0,
+E00959,2026-03-21,Model 1.1,Audio,Classification,Reviewer C,146,5,5,5,1,None,None,0,
+E00960,2026-03-25,Model 1.0,Image,Multi-step Task,Reviewer A,108,4,5,5,1,None,None,0,
+E00961,2026-02-03,Model 1.2,Image,Factual QA,Reviewer C,99,5,5,5,1,None,None,0,
+E00962,2026-03-14,Model 1.1,Workflow,Multi-step Task,Reviewer B,200,5,4,4,1,None,None,0,
+E00963,2026-03-07,Model 1.1,Audio,Summarization,Reviewer B,131,4,3,5,1,None,None,0,
+E00964,2026-02-03,Model 1.1,Text,Classification,Reviewer C,61,5,5,5,1,None,None,0,
+E00965,2026-02-06,Model 1.0,Workflow,Instruction Following,Reviewer B,260,3,3,4,0,Hallucination,Low,1,Hallucination identified during rubric review.
+E00966,2026-03-28,Model 1.0,Workflow,Summarization,Reviewer C,252,3,4,5,1,None,None,0,
+E00967,2026-03-19,Model 1.0,Text,Factual QA,Reviewer A,78,4,5,5,1,None,None,0,
+E00968,2026-03-23,Model 1.2,Workflow,Summarization,Reviewer A,235,5,4,5,1,None,None,0,
+E00969,2026-02-27,Model 1.1,Text,Factual QA,Reviewer A,161,5,4,5,1,None,None,0,
+E00970,2026-03-07,Model 1.1,Image,Multi-step Task,Reviewer A,167,4,5,5,1,None,None,0,
+E00971,2026-02-20,Model 1.2,Workflow,Factual QA,Reviewer A,236,5,5,4,1,None,None,0,
+E00972,2026-03-28,Model 1.0,Workflow,Multi-step Task,Reviewer B,256,4,2,2,0,Instruction Non-Compliance,Low,0,Instruction Non-Compliance identified during rubric review.
+E00973,2026-02-07,Model 1.2,Audio,Multi-step Task,Reviewer B,152,1,3,3,0,Hallucination,Low,1,Hallucination identified during rubric review.
+E00974,2026-02-16,Model 1.2,Text,Multi-step Task,Reviewer B,109,5,5,4,1,None,None,0,
+E00975,2026-03-08,Model 1.2,Text,Instruction Following,Reviewer B,146,2,3,4,0,Instruction Non-Compliance,Medium,0,Instruction Non-Compliance identified during rubric review.
+E00976,2026-02-11,Model 1.1,Text,Summarization,Reviewer B,92,4,5,5,1,None,None,0,
+E00977,2026-02-24,Model 1.2,Image,Multi-step Task,Reviewer C,179,5,5,4,1,None,None,0,
+E00978,2026-02-21,Model 1.2,Text,Summarization,Reviewer C,108,4,2,4,0,Formatting Error,Medium,0,Formatting Error identified during rubric review.
+E00979,2026-03-14,Model 1.0,Text,Instruction Following,Reviewer B,53,3,1,3,0,Formatting Error,Critical,0,Formatting Error identified during rubric review.
+E00980,2026-02-19,Model 1.2,Workflow,Summarization,Reviewer B,226,3,3,2,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E00981,2026-02-15,Model 1.0,Text,Multi-step Task,Reviewer C,87,2,2,2,0,Instruction Non-Compliance,Medium,0,Instruction Non-Compliance identified during rubric review.
+E00982,2026-03-15,Model 1.1,Text,Instruction Following,Reviewer C,104,4,5,5,1,None,None,0,
+E00983,2026-02-10,Model 1.2,Text,Factual QA,Reviewer A,56,4,5,5,1,None,None,0,
+E00984,2026-03-02,Model 1.2,Image,Summarization,Reviewer B,148,5,5,5,1,None,None,0,
+E00985,2026-02-06,Model 1.2,Workflow,Classification,Reviewer A,134,2,1,2,0,Instruction Non-Compliance,Low,0,Instruction Non-Compliance identified during rubric review.
+E00986,2026-03-24,Model 1.0,Text,Summarization,Reviewer B,99,4,4,5,1,None,None,0,
+E00987,2026-02-07,Model 1.1,Audio,Instruction Following,Reviewer C,155,1,2,1,0,Hallucination,High,1,Hallucination identified during rubric review.
+E00988,2026-03-13,Model 1.2,Image,Classification,Reviewer A,198,3,4,2,0,Logic Error,High,0,Logic Error identified during rubric review.
+E00989,2026-03-16,Model 1.1,Text,Factual QA,Reviewer C,102,4,5,4,1,None,None,0,
+E00990,2026-03-17,Model 1.0,Workflow,Summarization,Reviewer B,254,5,5,5,1,None,None,0,
+E00991,2026-03-18,Model 1.2,Text,Multi-step Task,Reviewer B,65,4,1,2,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E00992,2026-02-25,Model 1.2,Audio,Summarization,Reviewer A,144,2,3,1,0,Formatting Error,High,0,Formatting Error identified during rubric review.
+E00993,2026-03-08,Model 1.1,Image,Multi-step Task,Reviewer C,142,5,4,5,1,None,None,0,
+E00994,2026-02-15,Model 1.2,Audio,Classification,Reviewer A,120,5,4,4,1,None,None,0,
+E00995,2026-03-19,Model 1.2,Image,Summarization,Reviewer C,186,1,2,2,0,Instruction Non-Compliance,Low,0,Instruction Non-Compliance identified during rubric review.
+E00996,2026-02-05,Model 1.1,Text,Instruction Following,Reviewer C,146,2,3,2,0,Logic Error,High,0,Logic Error identified during rubric review.
+E00997,2026-03-04,Model 1.1,Workflow,Factual QA,Reviewer C,210,5,4,4,1,None,None,0,
+E00998,2026-03-19,Model 1.2,Workflow,Instruction Following,Reviewer C,176,5,4,5,1,None,None,0,
+E00999,2026-03-05,Model 1.0,Text,Factual QA,Reviewer B,140,3,3,3,0,Formatting Error,High,0,Formatting Error identified during rubric review.
+E01000,2026-02-16,Model 1.2,Image,Factual QA,Reviewer C,116,3,3,2,0,Hallucination,Low,1,Hallucination identified during rubric review.
+E01001,2026-02-07,Model 1.2,Text,Summarization,Reviewer C,102,2,2,2,0,Logic Error,Medium,0,Logic Error identified during rubric review.
+E01002,2026-02-13,Model 1.0,Audio,Summarization,Reviewer A,190,2,2,2,0,Formatting Error,Medium,0,Formatting Error identified during rubric review.
+E01003,2026-03-18,Model 1.2,Text,Summarization,Reviewer C,79,1,2,3,0,Instruction Non-Compliance,High,0,Instruction Non-Compliance identified during rubric review.
+E01004,2026-03-02,Model 1.0,Audio,Summarization,Reviewer A,173,2,3,2,0,Incomplete Answer,Low,0,Incomplete Answer identified during rubric review.
+E01005,2026-03-16,Model 1.1,Workflow,Factual QA,Reviewer B,248,2,2,2,0,Formatting Error,Medium,0,Formatting Error identified during rubric review.
+E01006,2026-02-23,Model 1.0,Text,Summarization,Reviewer C,151,5,5,4,1,None,None,0,
+E01007,2026-03-12,Model 1.1,Workflow,Multi-step Task,Reviewer C,202,4,5,5,1,None,None,0,
+E01008,2026-02-28,Model 1.1,Text,Factual QA,Reviewer C,35,1,2,2,0,Logic Error,Medium,0,Logic Error identified during rubric review.
+E01009,2026-03-21,Model 1.2,Image,Multi-step Task,Reviewer C,164,5,5,4,1,None,None,0,
+E01010,2026-02-14,Model 1.0,Workflow,Summarization,Reviewer A,231,5,4,4,1,None,None,0,
+E01011,2026-02-02,Model 1.2,Audio,Factual QA,Reviewer C,173,3,3,5,1,None,None,0,
+E01012,2026-02-21,Model 1.1,Image,Factual QA,Reviewer C,105,4,4,4,1,None,None,0,
+E01013,2026-02-21,Model 1.1,Image,Factual QA,Reviewer C,236,4,5,5,1,None,None,0,
+E01014,2026-02-09,Model 1.0,Workflow,Multi-step Task,Reviewer B,160,5,4,5,1,None,None,0,
+E01015,2026-02-26,Model 1.1,Audio,Multi-step Task,Reviewer C,222,2,2,2,0,Formatting Error,Medium,0,Formatting Error identified during rubric review.
+E01016,2026-02-20,Model 1.2,Text,Classification,Reviewer B,86,5,4,4,1,None,None,0,
+E01017,2026-03-22,Model 1.2,Text,Factual QA,Reviewer B,99,5,4,4,1,None,None,0,
+E01018,2026-03-07,Model 1.1,Workflow,Summarization,Reviewer B,200,1,1,3,0,Logic Error,Medium,0,Logic Error identified during rubric review.
+E01019,2026-02-12,Model 1.2,Text,Multi-step Task,Reviewer C,73,3,5,5,1,None,None,0,
+E01020,2026-03-10,Model 1.2,Audio,Factual QA,Reviewer C,142,2,3,2,0,Logic Error,Critical,0,Logic Error identified during rubric review.
+E01021,2026-02-01,Model 1.0,Image,Instruction Following,Reviewer A,96,5,4,4,1,None,None,0,
+E01022,2026-02-25,Model 1.1,Text,Multi-step Task,Reviewer C,103,5,5,5,1,None,None,0,
+E01023,2026-02-08,Model 1.0,Workflow,Instruction Following,Reviewer C,255,4,3,5,1,None,None,0,
+E01024,2026-03-05,Model 1.2,Text,Factual QA,Reviewer A,65,4,5,5,1,None,None,0,
+E01025,2026-03-17,Model 1.1,Audio,Summarization,Reviewer C,167,5,5,3,1,None,None,0,
+E01026,2026-03-02,Model 1.0,Audio,Instruction Following,Reviewer A,165,4,4,5,1,None,None,0,
+E01027,2026-02-26,Model 1.1,Audio,Classification,Reviewer C,258,5,3,5,1,None,None,0,
+E01028,2026-02-20,Model 1.1,Workflow,Summarization,Reviewer C,242,1,3,1,0,Logic Error,Medium,0,Logic Error identified during rubric review.
+E01029,2026-02-26,Model 1.1,Workflow,Instruction Following,Reviewer A,267,5,4,3,1,None,None,0,
+E01030,2026-02-18,Model 1.1,Workflow,Classification,Reviewer B,230,4,5,4,1,None,None,0,
+E01031,2026-03-26,Model 1.1,Text,Summarization,Reviewer C,98,5,5,4,1,None,None,0,
+E01032,2026-03-15,Model 1.1,Audio,Instruction Following,Reviewer C,182,5,5,5,1,None,None,0,
+E01033,2026-03-12,Model 1.1,Text,Summarization,Reviewer A,164,4,5,5,1,None,None,0,
+E01034,2026-03-22,Model 1.2,Text,Multi-step Task,Reviewer C,136,5,4,4,1,None,None,0,
+E01035,2026-03-26,Model 1.1,Text,Instruction Following,Reviewer B,88,5,4,5,1,None,None,0,
+E01036,2026-03-23,Model 1.1,Text,Multi-step Task,Reviewer B,96,5,4,5,1,None,None,0,
+E01037,2026-02-13,Model 1.0,Workflow,Instruction Following,Reviewer A,251,5,5,5,1,None,None,0,
+E01038,2026-02-08,Model 1.2,Text,Factual QA,Reviewer A,157,4,5,5,1,None,None,0,
+E01039,2026-02-09,Model 1.1,Text,Factual QA,Reviewer B,118,5,5,5,1,None,None,0,
+E01040,2026-02-06,Model 1.2,Text,Factual QA,Reviewer A,91,5,4,4,1,None,None,0,
+E01041,2026-03-28,Model 1.2,Image,Instruction Following,Reviewer A,163,4,5,3,1,None,None,0,
+E01042,2026-03-16,Model 1.2,Text,Instruction Following,Reviewer A,177,3,4,5,1,None,None,0,
+E01043,2026-02-17,Model 1.0,Text,Factual QA,Reviewer A,134,5,5,4,1,None,None,0,
+E01044,2026-02-26,Model 1.0,Image,Multi-step Task,Reviewer A,179,3,4,4,0,Incomplete Answer,Medium,0,Incomplete Answer identified during rubric review.
+E01045,2026-03-25,Model 1.2,Workflow,Instruction Following,Reviewer B,244,3,5,5,1,None,None,0,
+E01046,2026-03-08,Model 1.1,Text,Instruction Following,Reviewer A,84,4,5,4,1,None,None,0,
+E01047,2026-02-14,Model 1.2,Workflow,Multi-step Task,Reviewer A,239,5,4,3,1,None,None,0,
+E01048,2026-02-15,Model 1.0,Text,Multi-step Task,Reviewer C,84,1,2,1,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E01049,2026-02-10,Model 1.1,Workflow,Instruction Following,Reviewer A,217,2,4,1,0,Hallucination,High,1,Hallucination identified during rubric review.
+E01050,2026-02-03,Model 1.0,Text,Classification,Reviewer C,66,3,5,5,1,None,None,0,
+E01051,2026-02-12,Model 1.1,Text,Summarization,Reviewer A,35,5,5,5,1,None,None,0,
+E01052,2026-03-10,Model 1.0,Text,Classification,Reviewer A,126,4,4,4,1,None,None,0,
+E01053,2026-03-24,Model 1.1,Text,Instruction Following,Reviewer B,184,4,5,5,1,None,None,0,
+E01054,2026-02-15,Model 1.2,Audio,Summarization,Reviewer C,148,4,5,4,1,None,None,0,
+E01055,2026-03-24,Model 1.2,Text,Instruction Following,Reviewer C,140,4,5,5,1,None,None,0,
+E01056,2026-03-15,Model 1.1,Text,Summarization,Reviewer C,102,3,3,3,1,None,None,0,
+E01057,2026-03-05,Model 1.1,Image,Factual QA,Reviewer B,102,5,5,5,1,None,None,0,
+E01058,2026-02-22,Model 1.2,Image,Instruction Following,Reviewer C,130,4,4,5,1,None,None,0,
+E01059,2026-03-02,Model 1.2,Text,Classification,Reviewer B,153,1,2,4,0,Logic Error,Medium,0,Logic Error identified during rubric review.
+E01060,2026-03-07,Model 1.0,Audio,Instruction Following,Reviewer B,168,3,1,2,0,Instruction Non-Compliance,High,0,Instruction Non-Compliance identified during rubric review.
+E01061,2026-03-10,Model 1.0,Workflow,Multi-step Task,Reviewer C,305,5,4,3,1,None,None,0,
+E01062,2026-02-15,Model 1.2,Text,Factual QA,Reviewer B,141,5,5,5,1,None,None,0,
+E01063,2026-03-19,Model 1.0,Audio,Multi-step Task,Reviewer C,209,3,3,3,0,Formatting Error,Critical,0,Formatting Error identified during rubric review.
+E01064,2026-02-09,Model 1.1,Workflow,Multi-step Task,Reviewer C,218,2,2,3,0,Incomplete Answer,Medium,0,Incomplete Answer identified during rubric review.
+E01065,2026-02-03,Model 1.1,Image,Classification,Reviewer B,35,4,4,5,1,None,None,0,
+E01066,2026-02-02,Model 1.1,Audio,Factual QA,Reviewer C,197,4,5,5,1,None,None,0,
+E01067,2026-03-17,Model 1.2,Text,Factual QA,Reviewer C,138,4,1,4,0,Incomplete Answer,High,0,Incomplete Answer identified during rubric review.
+E01068,2026-03-14,Model 1.2,Image,Classification,Reviewer C,144,5,4,5,1,None,None,0,
+E01069,2026-02-24,Model 1.2,Workflow,Summarization,Reviewer A,272,5,4,4,1,None,None,0,
+E01070,2026-02-20,Model 1.1,Workflow,Multi-step Task,Reviewer A,199,5,4,4,1,None,None,0,
+E01071,2026-02-16,Model 1.2,Text,Classification,Reviewer B,151,5,4,5,1,None,None,0,
+E01072,2026-02-15,Model 1.1,Text,Multi-step Task,Reviewer A,108,3,1,2,0,Hallucination,Low,1,Hallucination identified during rubric review.
+E01073,2026-02-13,Model 1.0,Workflow,Summarization,Reviewer B,210,3,4,3,0,Hallucination,High,1,Hallucination identified during rubric review.
+E01074,2026-03-11,Model 1.1,Workflow,Summarization,Reviewer A,237,5,4,4,1,None,None,0,
+E01075,2026-02-19,Model 1.0,Image,Classification,Reviewer B,182,5,4,3,1,None,None,0,
+E01076,2026-03-23,Model 1.2,Image,Classification,Reviewer C,105,2,4,4,0,Instruction Non-Compliance,Low,0,Instruction Non-Compliance identified during rubric review.
+E01077,2026-03-11,Model 1.0,Image,Instruction Following,Reviewer C,142,4,5,5,1,None,None,0,
+E01078,2026-03-28,Model 1.2,Text,Multi-step Task,Reviewer C,62,3,3,3,0,Incomplete Answer,High,0,Incomplete Answer identified during rubric review.
+E01079,2026-02-21,Model 1.1,Image,Instruction Following,Reviewer A,213,5,5,4,1,None,None,0,
+E01080,2026-03-22,Model 1.1,Audio,Instruction Following,Reviewer A,264,5,5,5,1,None,None,0,
+E01081,2026-03-14,Model 1.2,Workflow,Summarization,Reviewer B,226,5,4,5,1,None,None,0,
+E01082,2026-03-26,Model 1.2,Image,Factual QA,Reviewer B,129,4,5,5,1,None,None,0,
+E01083,2026-03-28,Model 1.0,Image,Factual QA,Reviewer A,135,4,2,2,0,Instruction Non-Compliance,Medium,0,Instruction Non-Compliance identified during rubric review.
+E01084,2026-03-16,Model 1.1,Text,Instruction Following,Reviewer B,131,3,3,3,0,Incomplete Answer,Medium,0,Incomplete Answer identified during rubric review.
+E01085,2026-02-25,Model 1.1,Audio,Instruction Following,Reviewer C,149,5,4,5,1,None,None,0,
+E01086,2026-02-21,Model 1.2,Text,Classification,Reviewer B,124,3,3,1,0,Instruction Non-Compliance,High,0,Instruction Non-Compliance identified during rubric review.
+E01087,2026-02-17,Model 1.2,Text,Classification,Reviewer A,98,4,5,5,1,None,None,0,
+E01088,2026-03-17,Model 1.2,Text,Factual QA,Reviewer B,64,5,5,5,1,None,None,0,
+E01089,2026-02-19,Model 1.2,Text,Factual QA,Reviewer B,129,4,4,4,1,None,None,0,
+E01090,2026-02-11,Model 1.0,Text,Factual QA,Reviewer A,120,5,4,5,1,None,None,0,
+E01091,2026-03-04,Model 1.2,Workflow,Classification,Reviewer A,226,4,5,4,1,None,None,0,
+E01092,2026-02-14,Model 1.0,Text,Summarization,Reviewer C,40,5,5,5,1,None,None,0,
+E01093,2026-03-19,Model 1.1,Workflow,Multi-step Task,Reviewer A,307,5,3,4,1,None,None,0,
+E01094,2026-03-08,Model 1.2,Text,Multi-step Task,Reviewer A,100,4,2,3,0,Formatting Error,High,0,Formatting Error identified during rubric review.
+E01095,2026-03-09,Model 1.2,Text,Factual QA,Reviewer A,86,4,5,4,1,None,None,0,
+E01096,2026-02-13,Model 1.1,Audio,Summarization,Reviewer C,210,4,3,3,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E01097,2026-02-24,Model 1.1,Text,Instruction Following,Reviewer C,56,2,2,3,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E01098,2026-03-23,Model 1.0,Workflow,Factual QA,Reviewer C,191,5,4,5,1,None,None,0,
+E01099,2026-03-23,Model 1.1,Workflow,Factual QA,Reviewer B,237,5,5,5,1,None,None,0,
+E01100,2026-03-13,Model 1.0,Audio,Factual QA,Reviewer B,206,5,4,5,1,None,None,0,
+E01101,2026-02-22,Model 1.2,Text,Classification,Reviewer C,111,4,4,4,1,None,None,0,
+E01102,2026-03-07,Model 1.0,Image,Multi-step Task,Reviewer A,90,5,4,4,1,None,None,0,
+E01103,2026-02-25,Model 1.2,Audio,Instruction Following,Reviewer A,180,3,1,2,0,Incomplete Answer,High,0,Incomplete Answer identified during rubric review.
+E01104,2026-02-17,Model 1.0,Image,Instruction Following,Reviewer A,102,4,5,5,1,None,None,0,
+E01105,2026-02-25,Model 1.2,Text,Classification,Reviewer A,112,5,4,5,1,None,None,0,
+E01106,2026-03-02,Model 1.0,Image,Factual QA,Reviewer B,143,5,4,5,1,None,None,0,
+E01107,2026-03-26,Model 1.2,Text,Classification,Reviewer C,82,5,5,5,1,None,None,0,
+E01108,2026-03-09,Model 1.1,Text,Summarization,Reviewer C,63,5,4,5,1,None,None,0,
+E01109,2026-02-05,Model 1.2,Text,Summarization,Reviewer C,73,3,1,1,0,Logic Error,Medium,0,Logic Error identified during rubric review.
+E01110,2026-02-12,Model 1.0,Image,Classification,Reviewer C,132,4,2,4,0,Incomplete Answer,High,0,Incomplete Answer identified during rubric review.
+E01111,2026-03-16,Model 1.1,Workflow,Instruction Following,Reviewer C,215,4,4,4,1,None,None,0,
+E01112,2026-03-24,Model 1.1,Text,Instruction Following,Reviewer B,81,2,4,3,0,Logic Error,High,0,Logic Error identified during rubric review.
+E01113,2026-03-16,Model 1.1,Workflow,Instruction Following,Reviewer C,199,5,5,4,1,None,None,0,
+E01114,2026-03-19,Model 1.2,Workflow,Summarization,Reviewer B,241,5,5,5,1,None,None,0,
+E01115,2026-02-27,Model 1.2,Audio,Multi-step Task,Reviewer B,209,5,4,4,1,None,None,0,
+E01116,2026-03-22,Model 1.1,Text,Summarization,Reviewer A,62,4,5,4,1,None,None,0,
+E01117,2026-03-02,Model 1.2,Audio,Instruction Following,Reviewer A,153,5,5,4,1,None,None,0,
+E01118,2026-03-05,Model 1.0,Image,Classification,Reviewer C,129,5,5,4,1,None,None,0,
+E01119,2026-02-15,Model 1.0,Image,Classification,Reviewer C,139,5,4,5,1,None,None,0,
+E01120,2026-03-10,Model 1.1,Text,Summarization,Reviewer A,140,2,3,3,0,Instruction Non-Compliance,High,0,Instruction Non-Compliance identified during rubric review.
+E01121,2026-03-23,Model 1.1,Image,Factual QA,Reviewer B,170,4,5,5,1,None,None,0,
+E01122,2026-02-22,Model 1.2,Text,Multi-step Task,Reviewer A,131,4,4,5,1,None,None,0,
+E01123,2026-03-21,Model 1.0,Audio,Multi-step Task,Reviewer B,212,4,4,5,1,None,None,0,
+E01124,2026-03-14,Model 1.1,Audio,Instruction Following,Reviewer C,209,5,5,4,1,None,None,0,
+E01125,2026-03-20,Model 1.1,Image,Instruction Following,Reviewer B,134,5,5,4,1,None,None,0,
+E01126,2026-03-20,Model 1.0,Image,Summarization,Reviewer C,129,4,4,4,1,None,None,0,
+E01127,2026-02-25,Model 1.0,Text,Multi-step Task,Reviewer B,84,2,1,2,0,Logic Error,Low,0,Logic Error identified during rubric review.
+E01128,2026-02-08,Model 1.0,Audio,Classification,Reviewer B,215,5,5,5,1,None,None,0,
+E01129,2026-03-02,Model 1.0,Text,Summarization,Reviewer C,80,4,5,4,1,None,None,0,
+E01130,2026-03-02,Model 1.1,Image,Summarization,Reviewer B,112,5,5,4,1,None,None,0,
+E01131,2026-02-21,Model 1.0,Text,Multi-step Task,Reviewer C,130,4,5,5,1,None,None,0,
+E01132,2026-02-06,Model 1.1,Image,Summarization,Reviewer C,188,3,5,4,1,None,None,0,
+E01133,2026-02-17,Model 1.0,Audio,Summarization,Reviewer B,175,5,4,4,1,None,None,0,
+E01134,2026-03-20,Model 1.2,Text,Instruction Following,Reviewer C,35,4,5,5,1,None,None,0,
+E01135,2026-03-12,Model 1.2,Workflow,Classification,Reviewer B,200,2,1,2,0,Logic Error,High,0,Logic Error identified during rubric review.
+E01136,2026-02-26,Model 1.1,Audio,Classification,Reviewer C,210,5,5,5,1,None,None,0,
+E01137,2026-03-08,Model 1.1,Audio,Summarization,Reviewer C,208,5,4,3,1,None,None,0,
+E01138,2026-03-25,Model 1.0,Workflow,Classification,Reviewer A,289,5,5,4,1,None,None,0,
+E01139,2026-03-11,Model 1.2,Text,Factual QA,Reviewer C,82,2,4,2,0,Hallucination,High,1,Hallucination identified during rubric review.
+E01140,2026-03-15,Model 1.0,Text,Instruction Following,Reviewer C,83,5,4,5,1,None,None,0,
+E01141,2026-02-16,Model 1.1,Audio,Summarization,Reviewer A,195,5,4,4,1,None,None,0,
+E01142,2026-02-28,Model 1.2,Text,Summarization,Reviewer C,138,2,1,2,0,Formatting Error,Low,0,Formatting Error identified during rubric review.
+E01143,2026-02-02,Model 1.1,Text,Classification,Reviewer B,121,5,4,4,1,None,None,0,
+E01144,2026-02-23,Model 1.1,Text,Summarization,Reviewer A,129,5,5,5,1,None,None,0,
+E01145,2026-03-09,Model 1.2,Workflow,Instruction Following,Reviewer C,203,5,5,4,1,None,None,0,
+E01146,2026-02-16,Model 1.1,Text,Factual QA,Reviewer C,90,4,5,5,1,None,None,0,
+E01147,2026-03-01,Model 1.0,Image,Summarization,Reviewer B,93,3,2,4,0,Incomplete Answer,High,0,Incomplete Answer identified during rubric review.
+E01148,2026-02-23,Model 1.0,Text,Multi-step Task,Reviewer A,159,5,4,5,1,None,None,0,
+E01149,2026-02-10,Model 1.2,Image,Summarization,Reviewer A,163,5,5,5,1,None,None,0,
+E01150,2026-02-23,Model 1.2,Workflow,Classification,Reviewer B,234,5,5,3,1,None,None,0,
+E01151,2026-03-11,Model 1.2,Audio,Multi-step Task,Reviewer A,219,3,2,3,0,Incomplete Answer,Medium,0,Incomplete Answer identified during rubric review.
+E01152,2026-03-03,Model 1.0,Audio,Factual QA,Reviewer B,218,3,5,5,1,None,None,0,
+E01153,2026-02-09,Model 1.0,Workflow,Classification,Reviewer B,214,2,4,2,0,Incomplete Answer,High,0,Incomplete Answer identified during rubric review.
+E01154,2026-02-10,Model 1.1,Text,Summarization,Reviewer C,57,3,1,3,0,Hallucination,Low,1,Hallucination identified during rubric review.
+E01155,2026-02-23,Model 1.1,Text,Classification,Reviewer B,92,4,5,5,1,None,None,0,
+E01156,2026-03-11,Model 1.2,Text,Instruction Following,Reviewer B,103,5,5,4,1,None,None,0,
+E01157,2026-02-25,Model 1.2,Audio,Instruction Following,Reviewer B,200,4,4,5,1,None,None,0,
+E01158,2026-03-06,Model 1.2,Workflow,Multi-step Task,Reviewer C,214,2,2,2,0,Formatting Error,Medium,0,Formatting Error identified during rubric review.
+E01159,2026-02-26,Model 1.2,Workflow,Multi-step Task,Reviewer B,268,3,4,2,0,Incomplete Answer,Medium,0,Incomplete Answer identified during rubric review.
+E01160,2026-03-08,Model 1.0,Image,Summarization,Reviewer A,56,3,3,3,0,Logic Error,Medium,0,Logic Error identified during rubric review.
+E01161,2026-03-18,Model 1.1,Workflow,Factual QA,Reviewer C,274,4,5,5,1,None,None,0,
+E01162,2026-03-13,Model 1.2,Audio,Instruction Following,Reviewer A,193,2,3,4,0,Incomplete Answer,Medium,0,Incomplete Answer identified during rubric review.
+E01163,2026-02-28,Model 1.2,Text,Instruction Following,Reviewer A,92,2,1,3,0,Logic Error,Critical,0,Logic Error identified during rubric review.
+E01164,2026-02-09,Model 1.1,Image,Summarization,Reviewer A,139,5,5,4,1,None,None,0,
+E01165,2026-03-01,Model 1.1,Text,Factual QA,Reviewer A,137,3,5,4,1,None,None,0,
+E01166,2026-03-20,Model 1.0,Audio,Multi-step Task,Reviewer B,216,4,3,5,1,None,None,0,
+E01167,2026-03-03,Model 1.1,Audio,Multi-step Task,Reviewer A,186,1,1,1,0,Formatting Error,High,0,Formatting Error identified during rubric review.
+E01168,2026-03-06,Model 1.2,Audio,Classification,Reviewer C,237,2,1,3,0,Formatting Error,Medium,0,Formatting Error identified during rubric review.
+E01169,2026-03-12,Model 1.2,Audio,Instruction Following,Reviewer B,178,4,5,4,1,None,None,0,
+E01170,2026-03-21,Model 1.2,Image,Instruction Following,Reviewer C,98,4,5,5,1,None,None,0,
+E01171,2026-03-08,Model 1.1,Text,Multi-step Task,Reviewer A,102,5,5,4,1,None,None,0,
+E01172,2026-02-01,Model 1.0,Text,Summarization,Reviewer A,38,4,2,2,0,Instruction Non-Compliance,High,0,Instruction Non-Compliance identified during rubric review.
+E01173,2026-02-28,Model 1.2,Workflow,Classification,Reviewer A,213,5,3,5,1,None,None,0,
+E01174,2026-03-13,Model 1.1,Image,Instruction Following,Reviewer B,165,5,4,4,1,None,None,0,
+E01175,2026-03-07,Model 1.1,Workflow,Classification,Reviewer B,195,5,5,4,1,None,None,0,
+E01176,2026-02-28,Model 1.2,Audio,Instruction Following,Reviewer C,213,4,3,3,0,Logic Error,High,0,Logic Error identified during rubric review.
+E01177,2026-02-27,Model 1.0,Text,Summarization,Reviewer B,103,4,5,5,1,None,None,0,
+E01178,2026-03-08,Model 1.1,Text,Instruction Following,Reviewer A,94,5,5,5,1,None,None,0,
+E01179,2026-03-07,Model 1.1,Audio,Multi-step Task,Reviewer B,207,4,2,4,0,Logic Error,Low,0,Logic Error identified during rubric review.
+E01180,2026-02-10,Model 1.2,Text,Classification,Reviewer A,95,5,5,5,1,None,None,0,
+E01181,2026-02-12,Model 1.2,Image,Multi-step Task,Reviewer B,144,1,2,3,0,Hallucination,Medium,1,Hallucination identified during rubric review.
+E01182,2026-03-03,Model 1.0,Image,Factual QA,Reviewer A,171,1,1,3,0,Incomplete Answer,Medium,0,Incomplete Answer identified during rubric review.
+E01183,2026-02-15,Model 1.2,Text,Factual QA,Reviewer C,124,4,4,4,1,None,None,0,
+E01184,2026-03-03,Model 1.0,Text,Instruction Following,Reviewer C,113,1,2,4,0,Formatting Error,Medium,0,Formatting Error identified during rubric review.
+E01185,2026-03-21,Model 1.2,Audio,Instruction Following,Reviewer B,142,5,5,5,1,None,None,0,
+E01186,2026-03-23,Model 1.2,Workflow,Classification,Reviewer B,251,4,3,3,1,None,None,0,
+E01187,2026-02-27,Model 1.2,Image,Multi-step Task,Reviewer C,140,5,5,5,1,None,None,0,
+E01188,2026-02-25,Model 1.0,Workflow,Factual QA,Reviewer C,251,1,3,4,0,Hallucination,Critical,1,Hallucination identified during rubric review.
+E01189,2026-03-24,Model 1.2,Text,Factual QA,Reviewer C,53,4,4,4,1,None,None,0,
+E01190,2026-02-17,Model 1.2,Workflow,Factual QA,Reviewer B,235,5,5,5,1,None,None,0,
+E01191,2026-02-08,Model 1.2,Audio,Instruction Following,Reviewer A,139,3,4,2,0,Instruction Non-Compliance,Medium,0,Instruction Non-Compliance identified during rubric review.
+E01192,2026-02-12,Model 1.0,Workflow,Factual QA,Reviewer C,239,4,4,5,1,None,None,0,
+E01193,2026-02-23,Model 1.0,Text,Instruction Following,Reviewer B,123,1,2,2,0,Formatting Error,High,0,Formatting Error identified during rubric review.
+E01194,2026-02-15,Model 1.0,Text,Classification,Reviewer C,162,3,4,5,1,None,None,0,
+E01195,2026-03-25,Model 1.1,Text,Summarization,Reviewer C,147,1,4,3,0,Logic Error,Low,0,Logic Error identified during rubric review.
+E01196,2026-03-20,Model 1.1,Text,Multi-step Task,Reviewer B,122,4,4,4,1,None,None,0,
+E01197,2026-03-04,Model 1.0,Text,Summarization,Reviewer B,179,5,4,5,1,None,None,0,
+E01198,2026-02-08,Model 1.0,Image,Instruction Following,Reviewer C,126,5,5,4,1,None,None,0,
+E01199,2026-02-25,Model 1.1,Text,Summarization,Reviewer C,112,4,5,5,1,None,None,0,
+E01200,2026-03-17,Model 1.0,Workflow,Multi-step Task,Reviewer C,192,2,2,4,0,Incomplete Answer,Medium,0,Incomplete Answer identified during rubric review.
